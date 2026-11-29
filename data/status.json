@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-11-29 00:37 UTC",
+  "updated_utc": "2026-11-29 08:45 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-11-27",
-      "close": 59866.37,
-      "change_1d_pct": -1.04
+      "date": "2026-11-28",
+      "close": 59321.42,
+      "change_1d_pct": -0.91
     },
     "GOLD": {
       "date": "2026-11-27",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "The Christmas menu 2026 makeover: From picky bits to pistachio tiramisu",
-    "Pupils to learn financial literacy and how to spot misinformation",
+    "The Beach Boys co-founder Mike Love dies aged 85",
+    "Spaniards vote in general election with PM Sanchez in tight race",
+    "Israeli leadership rivals to hold critical talks to break election deadlock",
+    "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "Arsenal v Man City: The title showdown that probably doesn't matter",
     "The Papers: 'Harry meets King' and 'Plea to vax kids'",
-    "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
-    "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-    "Ministers consider new funding to support terror victims",
-    "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
-    "Man arrested on suspicion of murdering girl, 16",
-    "'No present quite like a book,' says Queen Camilla in open letter to nation",
-    "England's inability to switch attack tracks exposed by savvy All Blacks",
-    "Being scammed is 'such a challenge to overcome'",
-    "Christmas market 'absolutely vital' for businesses",
-    "Poundland closure 'big loss' for former mining town",
-    "Butcher blames costs for closure after 127 years",
-    "Will new energy fixes cost more in January?"
+    "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+    "Google halts 'illegal construction' of Belgian AI data centre",
+    "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    "November to end with heavy rain but drought continues into winter for many",
+    "Independent shops pin hopes on Christmas events",
+    "How to cut the cost of Christmas, from dinners to days out",
+    "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "What do people think of Translink's off-peak discount ending?",
+    "Being scammed is 'such a challenge to overcome'"
   ],
   "ideas": [
     {
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.9,
+      "BTC": 48.8,
       "GOLD": 57.4
     }
   }
