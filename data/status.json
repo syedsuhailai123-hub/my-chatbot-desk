@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29 08:45 UTC",
+  "updated_utc": "2026-11-29 17:49 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -9,26 +9,26 @@
     },
     "GOLD": {
       "date": "2026-11-27",
-      "close": 3639.6,
-      "change_1d_pct": 2.94
+      "close": 3668.5,
+      "change_1d_pct": 3.75
     }
   },
   "headlines": [
-    "The Beach Boys co-founder Mike Love dies aged 85",
-    "Spaniards vote in general election with PM Sanchez in tight race",
-    "Israeli leadership rivals to hold critical talks to break election deadlock",
+    "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+    "Man charged with 16-year-old girl's murder",
+    "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
+    "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
+    "How fast-moving Crocombe slowed it down to seal series win",
+    "Insipid Scotland mauled by Argentina in Nations Championship closer",
+    "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
+    "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+    "Switzerland votes to ease strict arms export rules",
+    "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+    "Why solo dining is a rising self-care trend",
     "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "Arsenal v Man City: The title showdown that probably doesn't matter",
-    "The Papers: 'Harry meets King' and 'Plea to vax kids'",
-    "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
-    "Google halts 'illegal construction' of Belgian AI data centre",
-    "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-    "November to end with heavy rain but drought continues into winter for many",
     "Independent shops pin hopes on Christmas events",
     "How to cut the cost of Christmas, from dinners to days out",
-    "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "What do people think of Translink's off-peak discount ending?",
-    "Being scammed is 'such a challenge to overcome'"
+    "What do people think of Translink's off-peak discount ending?"
   ],
   "ideas": [
     {
