@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-01 11:48 UTC",
+  "updated_utc": "2026-12-02 10:50 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-11-30",
-      "close": 59535.66,
-      "change_1d_pct": -0.71
+      "date": "2026-12-01",
+      "close": 59621.58,
+      "change_1d_pct": 0.14
     },
     "GOLD": {
-      "date": "2026-11-30",
-      "close": 3665.8,
-      "change_1d_pct": 0.72
+      "date": "2026-12-01",
+      "close": 3627.7,
+      "change_1d_pct": -1.04
     }
   },
   "headlines": [
-    "Israeli extremists set fire to churches in West Bank, drawing outrage",
-    "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
-    "Los Angeles braces for 'life-threatening' storms and flash floods",
-    "French mother sentenced to 16 years for role as IS propagandist",
-    "Nearly 200 rescued from flooded retail park as rain disruption continues",
-    "Emergency alerts to mobiles should be sent in English first and Welsh second, PM says",
-    "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
-    "'Entire world' needs to see answers from VAR - Maresca",
-    "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
-    "Thames Water's lenders submit last ditch rescue plan",
-    "Thames Water's lenders submit last ditch rescue plan",
-    "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-    "How Nvidia became a money-making machine worth trillions",
-    "Below-inflation public sector pay would be a 'disgrace', union says",
-    "Anthropic says it has found theoretical weaknesses in encryption technology"
+    "Former church worker to face murder retrial over death of university lecturer",
+    "Premier League panel backs Yoro red despite FA overturning ban",
+    "US considering new Arctic strategy that would push allies to ramp up security spending",
+    "Several injured in fire at Central African Republic facility housing US-deported migrants",
+    "Judges to be legally required to dispel rape myths under government plans",
+    "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
+    "Legend George auctions amputated toe",
+    "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "Ugandan music legend Jose Chameleone dies aged 47",
+    "Open second bank account in case of cyber attack, AI minister advises",
+    "How community supermarkets are a vital 'stop gap'",
+    "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "Britons advised to open second bank account in case of cyber attack",
+    "New Citizens Advice hub opens after demand",
+    "Christmas toy exchange cancelled over venue woes"
   ],
   "ideas": [
     {
@@ -60,8 +60,8 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.8,
-      "GOLD": 57.5
+      "BTC": 48.7,
+      "GOLD": 57.4
     }
   }
 }
