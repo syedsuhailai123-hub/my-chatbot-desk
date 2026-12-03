@@ -58,8 +58,20 @@
       "mode_note": "Learning: 4/30 trades needed before any mode change."
     },
     "BTC-4h-breakout": {
-      "open": null,
-      "last_signal_t": 1796054400,
+      "open": {
+        "side": -1,
+        "entry": 52392.6484375,
+        "entry_t": 1796284800,
+        "last_t": 1796284800,
+        "atr": 1375.907494393368,
+        "stop": 54456.50967909005,
+        "target": 48264.92595431989,
+        "max_hold": 30,
+        "bars_held": 0,
+        "opened": "2026-12-03 08:00 UTC",
+        "shadow": false
+      },
+      "last_signal_t": 1796284800,
       "trades": [
         {
           "slot": "BTC-4h-breakout",
