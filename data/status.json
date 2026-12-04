@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04 08:35 UTC",
+  "updated_utc": "2026-12-04 17:56 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Your go-to hangover foods could be making you feel worse - try these swaps instead",
-    "Olympic cycling gold medallist Barker retires after crash",
-    "Bitcoin hits two-year low over AI encryption fears",
-    "The Chilean 'wonderkid' at the heart of Wimborne's record FA Cup run",
-    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-    "The quickest FA Cup goal that will never be watched back",
-    "Who are the winners and losers from the Scottish Budget?",
-    "Whistleblowers reveal 'real mess' that left 24,000 homes without water",
-    "The survivor who still can't go home 100 days after Nepal flood",
-    "Bitcoin hits two-year low over AI encryption fears",
-    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "Who are the winners and losers from the Scottish Budget?",
-    "Number of billionaires hits record high, banking giant says",
-    "Why people see totally different social media comments"
+    "Girl dies after Channel small boat crossing attempt",
+    "Trump overcomes O'Sullivan to reach UK semi-finals",
+    "Number of places for each country under UK-EU youth travel scheme revealed",
+    "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+    "Man denies offering to help Iranian intelligence service",
+    "Chancellor confirms £1.2bn miners' pension cash move",
+    "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "The crime that saw 'Dexter' killer handed a life sentence",
+    "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+    "Man, 28, denies killing politician Ann Widdecombe",
+    "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "How much ££ on a Secret Santa present?",
+    "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+    "Wall Street to launch all-night share trading",
+    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
   ],
   "ideas": [
     {
