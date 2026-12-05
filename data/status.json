@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-05 00:56 UTC",
+  "updated_utc": "2026-12-05 09:01 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-03",
-      "close": 52760.89,
-      "change_1d_pct": -10.37
+      "date": "2026-12-04",
+      "close": 45358.29,
+      "change_1d_pct": -14.03
     },
     "GOLD": {
       "date": "2026-12-04",
-      "close": 3820.1,
-      "change_1d_pct": 1.3
+      "close": 3783.3,
+      "change_1d_pct": 0.33
     }
   },
   "headlines": [
+    "McIlroy nine shots off lead at Australian Open",
+    "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+    "Heart surgeon linked to seven patient deaths sacked by NHS",
+    "Woman claims £12m lottery prize six months after ticket thrown in bin",
     "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "Relax rules on under-16s working to boost Christmas jobs, Tories say",
-    "Mayor Luke Campbell quits Reform UK",
-    "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "Trump posthumously pardons jazz legend Billie Holiday",
-    "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-    "Why is the US concerned about the TV licence fee?",
-    "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "Bancroft in Test contention despite Cummins issues",
+    "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "Meet the face behind a viral AI chatbot",
+    "From Anfield to Harvard: Origi on Liverpool and life after football",
+    "Thousands of toys on offer from £1 at charity sale",
     "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "US Supreme Court will not stop Fort Hood attacker's execution",
-    "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "Chancellor confirms £1.2bn miners' pension cash move",
-    "State pension and child maintenance sites back online after cyber-attack",
-    "Race to find new home for town centre post office"
+    "The biggest revelations of Jensen Huang's week in Washington",
+    "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "Nvidia shares tumble and US markets slide on ongoing AI concerns"
   ],
   "ideas": [
     {
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.6,
+      "BTC": 48.5,
       "GOLD": 57.6
     }
   }
