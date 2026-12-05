@@ -62,12 +62,12 @@
         "side": -1,
         "entry": 45417.23046875,
         "entry_t": 1796414400,
-        "last_t": 1796443200,
+        "last_t": 1796472000,
         "atr": 2297.132726845448,
         "stop": 48862.92955901817,
         "target": 38525.832288213656,
         "max_hold": 30,
-        "bars_held": 2,
+        "bars_held": 4,
         "opened": "2026-12-04 20:00 UTC",
         "shadow": false
       },
@@ -205,8 +205,20 @@
       "mode_note": "Learning: 0/30 trades needed before any mode change."
     },
     "GOLD-1h-reversion": {
-      "open": null,
-      "last_signal_t": 1795572000,
+      "open": {
+        "side": -1,
+        "entry": 3783.300048828125,
+        "entry_t": 1796418000,
+        "last_t": 1796418000,
+        "atr": 24.305704837592977,
+        "stop": 3819.7586060845147,
+        "target": 3710.382934315346,
+        "max_hold": 24,
+        "bars_held": 0,
+        "opened": "2026-12-04 21:00 UTC",
+        "shadow": false
+      },
+      "last_signal_t": 1796418000,
       "trades": [
         {
           "slot": "GOLD-1h-reversion",

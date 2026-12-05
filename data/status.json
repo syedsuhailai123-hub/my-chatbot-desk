@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05 09:01 UTC",
+  "updated_utc": "2026-12-05 17:57 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "McIlroy nine shots off lead at Australian Open",
-    "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-    "Heart surgeon linked to seven patient deaths sacked by NHS",
-    "Woman claims £12m lottery prize six months after ticket thrown in bin",
+    "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "Trump renames California forest after film star John Wayne",
+    "Lethargic Liverpool struggle to maintain Iraola intensity",
+    "Man Utd game goes ahead after fan protest blocked team bus",
+    "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+    "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+    "Girl who died crossing Channel was 11 and Turkish",
+    "After the Burnham bounce, is this week the government's first wobble?",
+    "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
     "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "Bancroft in Test contention despite Cummins issues",
-    "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-    "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "Meet the face behind a viral AI chatbot",
-    "From Anfield to Harvard: Origi on Liverpool and life after football",
+    "Community cafe tackles food poverty and isolation",
     "Thousands of toys on offer from £1 at charity sale",
     "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
     "The biggest revelations of Jensen Huang's week in Washington",
-    "Warren Buffett made billions - here's what you can learn from his approach to money",
-    "Nvidia shares tumble and US markets slide on ongoing AI concerns"
+    "Warren Buffett made billions - here's what you can learn from his approach to money"
   ],
   "ideas": [
     {
