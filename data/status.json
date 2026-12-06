@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06 17:07 UTC",
+  "updated_utc": "2026-12-06 23:21 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "New Yorkers march to honour immigrant chef killed in subway attack",
-    "Trump takes control of UK Championship final against Wu",
-    "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-    "Emotional Verstappen passes Piastri for thrilling win",
-    "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-    "Business secretary warns against laws to slow AI development",
-    "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-    "Police probe part of Lucy Letby investigation",
-    "Two men arrested after girl dies crossing Channel",
-    "Surfer dies in shark attack in eastern Australia",
+    "Watch: What hurdles remain before a new Israeli government forms?",
+    "Who has made Troy's Premier League team of the week?",
+    "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+    "Extraordinary era is over - but Arsenal set pace in throwback season",
+    "Watch: Destruction as tornadoes hit southern US states",
+    "Body of missing child found in pond, say police",
+    "Runner hurt in Colombia crash improving, say team",
+    "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
+    "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+    "Gambian president wins third term in tight election",
+    "The powerful figures and detail behind Man City deception - over 958 pages",
     "Business secretary warns against laws to slow AI development",
     "Burnham's meetings with Man City to be published 'shortly', minister says",
     "Two British men freed after 18 years in Dubai prison",
-    "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
-    "Jensen Huang's Senate grilling may be just a preview for what big tech has coming"
+    "'Mixed emotions' as bed poverty charity makes 20,000th delivery"
   ],
   "ideas": [
     {
