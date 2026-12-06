@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05 17:57 UTC",
+  "updated_utc": "2026-12-06 00:01 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,16 +14,16 @@
     }
   },
   "headlines": [
+    "Trump to face world champion Wu in UK final",
     "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "Trump renames California forest after film star John Wayne",
-    "Lethargic Liverpool struggle to maintain Iraola intensity",
-    "Man Utd game goes ahead after fan protest blocked team bus",
-    "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-    "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-    "Girl who died crossing Channel was 11 and Turkish",
-    "After the Burnham bounce, is this week the government's first wobble?",
-    "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-    "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "Watch: What we know about attack on Pakistan mine",
+    "Chaos, confusion and a game that nearly didn't happen",
+    "King and Queen reveal 2026 Christmas card",
+    "US military executes Fort Hood attacker by firing squad",
+    "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+    "Greece tax site temporarily taken offline over cyber-attack",
+    "Wiegman building England 2.0 as World Cup beckons",
     "Community cafe tackles food poverty and isolation",
     "Thousands of toys on offer from £1 at charity sale",
     "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
