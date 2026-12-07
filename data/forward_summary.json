@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07 08:06 UTC",
+  "updated_utc": "2026-12-07 21:52 UTC",
   "forward_start_utc": "2026-11-08 18:00 UTC",
   "rules_unchanged": true,
   "status": "WAITING: 27 of 40 trades needed",
@@ -10,7 +10,7 @@
   "profit_factor": 1.15,
   "avg_R": 0.103,
   "max_drawdown_pct": -2.49,
-  "buy_and_hold_since_start_pct": -7.04,
+  "buy_and_hold_since_start_pct": -6.7,
   "open_position": {
     "side": "LONG",
     "entry": 3792.1,

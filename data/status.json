@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07 08:06 UTC",
+  "updated_utc": "2026-12-07 21:52 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "'You do you' - three ways to stop overspending in December",
-    "Zelensky warns UK that Russia 'hates you'",
-    "Search for missing MH370 plane resumes as families cling to hope for answers",
-    "Pakistan accuses India's spy agency of masterminding copper mine attack",
-    "Hospital bosses given one month to draw up plans to end corridor care",
-    "Stonehenge to hold weddings from 2027 - for £13k",
-    "Peter Murrell: Who will get the motorhome?",
-    "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
-    "The Papers: 'Putin hates Britain' and 'Red and blue murder'",
-    "Bomb squad called in after suspicious package sent to Oxfordshire barracks",
-    "'You do you' - three ways to stop overspending in December",
+    "Nasa publishes first images of the Universe from new space telescope",
+    "Nvidia shares fall further as Huang's affair delays financial filing",
+    "White House uses $300m in settlement funds for Trump's DC projects",
+    "What we know about New York subway killing of chef Liang Jie Cai",
+    "Israel is on the verge of a new government. What next?",
+    "Man Utd drawn away to Chelsea in FA Cup third round",
+    "The unexpected and surprising details in the 958-page Man City document",
+    "Arrest after two men died in Channel crossing",
+    "Family tucks into gran's final Christmas pudding made in 1974",
+    "Banksy tribute to Michael Caine appears in London",
+    "Nvidia shares fall further as Huang's affair delays financial filing",
+    "Report calls for government spending transparency",
     "I save £10k a year in childcare by crossing the border",
-    "New 23-hour-a-day Wall Street trading kicks off in Asia",
-    "India wants to be a chip powerhouse. What's standing in its way?",
-    "Will more budget airlines go bankrupt and ticket prices go up?"
+    "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+    "What does Bezos investment mean for Liverpool?"
   ],
   "ideas": [
     {
