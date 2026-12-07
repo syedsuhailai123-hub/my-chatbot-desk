@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-06 23:21 UTC",
-  "equity": 10284.62,
+  "updated_utc": "2026-12-07 08:06 UTC",
+  "equity": 10181.78,
   "slots": {
     "BTC-1h-trend": {
       "mode": "active",
@@ -34,17 +34,11 @@
     },
     "GOLD-1h-reversion": {
       "mode": "active",
-      "mode_note": "Learning: 2/30 trades needed before any mode change.",
-      "trades": 2,
+      "mode_note": "Learning: 3/30 trades needed before any mode change.",
+      "trades": 3,
       "win_rate_pct": 0.0,
       "avg_R": -1.0,
-      "open": {
-        "side": "SHORT",
-        "entry": 3783.3,
-        "stop": 3819.76,
-        "target": 3710.38,
-        "shadow": false
-      }
+      "open": null
     },
     "GOLD-1d-breakout": {
       "mode": "active",
@@ -56,6 +50,18 @@
     }
   },
   "recent_trades": [
+    {
+      "slot": "GOLD-1h-reversion",
+      "side": "SHORT",
+      "entry": 3783.3,
+      "exit": 3819.7586,
+      "opened": "2026-12-04 21:00 UTC",
+      "closed": "2026-12-06 23:00 UTC",
+      "reason": "stop",
+      "R": -1.0,
+      "shadow": false,
+      "pnl_usd": -102.85
+    },
     {
       "slot": "BTC-4h-breakout",
       "side": "SHORT",

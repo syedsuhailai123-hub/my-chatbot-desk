@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-06 23:21 UTC",
+  "updated_utc": "2026-12-07 08:06 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-05",
-      "close": 43018.34,
-      "change_1d_pct": -5.16
+      "date": "2026-12-06",
+      "close": 46408.95,
+      "change_1d_pct": 7.88
     },
     "GOLD": {
       "date": "2026-12-04",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Watch: What hurdles remain before a new Israeli government forms?",
-    "Who has made Troy's Premier League team of the week?",
-    "Kevin Godley: 10cc star and music video pioneer dies aged 81",
-    "Extraordinary era is over - but Arsenal set pace in throwback season",
-    "Watch: Destruction as tornadoes hit southern US states",
-    "Body of missing child found in pond, say police",
-    "Runner hurt in Colombia crash improving, say team",
-    "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
-    "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
-    "Gambian president wins third term in tight election",
-    "The powerful figures and detail behind Man City deception - over 958 pages",
-    "Business secretary warns against laws to slow AI development",
-    "Burnham's meetings with Man City to be published 'shortly', minister says",
-    "Two British men freed after 18 years in Dubai prison",
-    "'Mixed emotions' as bed poverty charity makes 20,000th delivery"
+    "'You do you' - three ways to stop overspending in December",
+    "Zelensky warns UK that Russia 'hates you'",
+    "Search for missing MH370 plane resumes as families cling to hope for answers",
+    "Pakistan accuses India's spy agency of masterminding copper mine attack",
+    "Hospital bosses given one month to draw up plans to end corridor care",
+    "Stonehenge to hold weddings from 2027 - for £13k",
+    "Peter Murrell: Who will get the motorhome?",
+    "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
+    "The Papers: 'Putin hates Britain' and 'Red and blue murder'",
+    "Bomb squad called in after suspicious package sent to Oxfordshire barracks",
+    "'You do you' - three ways to stop overspending in December",
+    "I save £10k a year in childcare by crossing the border",
+    "New 23-hour-a-day Wall Street trading kicks off in Asia",
+    "India wants to be a chip powerhouse. What's standing in its way?",
+    "Will more budget airlines go bankrupt and ticket prices go up?"
   ],
   "ideas": [
     {
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.5,
+      "BTC": 48.4,
       "GOLD": 57.6
     }
   }
