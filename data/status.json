@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08 07:41 UTC",
+  "updated_utc": "2026-12-08 20:25 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "AI told the BBC how to build and detonate a bomb",
-    "Retail giant Woolworths websites down after new suspected cyberattack",
-    "Pochettino's attacking tactics need time but early signs impressive",
-    "Is Burnham on track to meet target of ending rough sleeping by Christmas?",
-    "Vote for your Sports Personality Team of the Year",
-    "I'm a Celebrity winner Rooney's brand could 'skyrocket'",
-    "Two years after Assad, optimism gives way to realism in Syria",
-    "Australia police arrest accountant accused of spying for China",
-    "Ethiopian athlete Frehiwot Gesese found dead at 20",
-    "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
-    "Retail giant Woolworths websites down after new suspected cyberattack",
-    "Moment French billionaire is slapped in the face as he arrives at court",
-    "More than 10,000 homes built on flood-risk land this year",
-    "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-    "We earn $290,000 - how our seesaw marriage has helped our careers"
+    "AOC puts White House ambitions on hold with safer bet on Senate run",
+    "Woman dies after brick thrown at bus on Teesside",
+    "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
+    "Edwardian building to be replaced by 'glass box'",
+    "Alexandria Ocasio-Cortez to run for Senate in 2028",
+    "Batman and Daredevil comic book author Frank Miller dies at 69",
+    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "School trust fined £140k for Russia sanction breach",
+    "Klitschko predicts victory for 'powerhouse' Joshua",
+    "Neglect arrests after child's body found in pond",
+    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "World on borrowed time with AI safety, Microsoft warns",
+    "Call to speed up botched insulation repairs over fears it could take 10 years",
+    "'Don't go without', says council in festive food offer",
+    "'Knock louder!' - Parcel delivery firms may face stricter rules"
   ],
   "ideas": [
     {
