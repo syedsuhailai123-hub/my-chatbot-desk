@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-07 21:52 UTC",
+  "updated_utc": "2026-12-08 07:41 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-06",
-      "close": 46408.95,
-      "change_1d_pct": 7.88
+      "date": "2026-12-07",
+      "close": 47403.43,
+      "change_1d_pct": 2.14
     },
     "GOLD": {
-      "date": "2026-12-04",
-      "close": 3783.3,
-      "change_1d_pct": 0.33
+      "date": "2026-12-07",
+      "close": 3784.8,
+      "change_1d_pct": 0.04
     }
   },
   "headlines": [
-    "Nasa publishes first images of the Universe from new space telescope",
-    "Nvidia shares fall further as Huang's affair delays financial filing",
-    "White House uses $300m in settlement funds for Trump's DC projects",
-    "What we know about New York subway killing of chef Liang Jie Cai",
-    "Israel is on the verge of a new government. What next?",
-    "Man Utd drawn away to Chelsea in FA Cup third round",
-    "The unexpected and surprising details in the 958-page Man City document",
-    "Arrest after two men died in Channel crossing",
-    "Family tucks into gran's final Christmas pudding made in 1974",
-    "Banksy tribute to Michael Caine appears in London",
-    "Nvidia shares fall further as Huang's affair delays financial filing",
-    "Report calls for government spending transparency",
-    "I save £10k a year in childcare by crossing the border",
-    "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-    "What does Bezos investment mean for Liverpool?"
+    "AI told the BBC how to build and detonate a bomb",
+    "Retail giant Woolworths websites down after new suspected cyberattack",
+    "Pochettino's attacking tactics need time but early signs impressive",
+    "Is Burnham on track to meet target of ending rough sleeping by Christmas?",
+    "Vote for your Sports Personality Team of the Year",
+    "I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+    "Two years after Assad, optimism gives way to realism in Syria",
+    "Australia police arrest accountant accused of spying for China",
+    "Ethiopian athlete Frehiwot Gesese found dead at 20",
+    "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
+    "Retail giant Woolworths websites down after new suspected cyberattack",
+    "Moment French billionaire is slapped in the face as he arrives at court",
+    "More than 10,000 homes built on flood-risk land this year",
+    "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+    "We earn $290,000 - how our seesaw marriage has helped our careers"
   ],
   "ideas": [
     {
@@ -60,8 +60,8 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.4,
-      "GOLD": 57.6
+      "BTC": 48.3,
+      "GOLD": 57.7
     }
   }
 }
