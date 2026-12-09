@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-09 05:42 UTC",
+  "updated_utc": "2026-12-09 20:55 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-07",
-      "close": 47403.43,
-      "change_1d_pct": 2.14
+      "date": "2026-12-08",
+      "close": 47297.52,
+      "change_1d_pct": -0.22
     },
     "GOLD": {
       "date": "2026-12-08",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
-    "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-    "Burnham to hold cross-party talks on social care ahead of review",
-    "Ferrari boss says controversial EV was launched in wrong colour",
-    "Alexandria Ocasio-Cortez to run for Senate in 2028",
-    "'It took over my brain': The hidden impact of neighbour noise",
-    "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-    "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-    "Councils say local government shake-up has cost millions and delayed decisions",
-    "More universities at risk of going bust, report says",
-    "Ferrari boss says controversial EV was launched in wrong colour",
-    "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-    "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-    "A resurgence for the soap that grows on trees",
-    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China"
+    "Authorities warn adding BBC levy to council tax could see non-payment rise",
+    "Boys charged with murder of woman on bus appear in court",
+    "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+    "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+    "Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'",
+    "National Insurance numbers stolen in Hargreaves Lansdown cyber-attack",
+    "Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison",
+    "Businesses told to patch systems over vulnerability in Microsoft software",
+    "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "Boy, 4, found dead in pond named by police",
+    "UK government drops JCB from event after claims it sold diggers to Russia",
+    "Fed raises interest rates as Trump demands a cut - here's what it means",
+    "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+    "Why the US central bank has raised interest rates despite Trump's call for cuts",
+    "Businesses told to patch systems over vulnerability in Microsoft software"
   ],
   "ideas": [
     {

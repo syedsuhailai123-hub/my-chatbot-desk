@@ -1,5 +1,5 @@
 {
-  "equity": 10181.775981614626,
+  "equity": 10079.95822179848,
   "slots": {
     "BTC-1h-trend": {
       "open": null,
@@ -58,19 +58,7 @@
       "mode_note": "Learning: 4/30 trades needed before any mode change."
     },
     "BTC-4h-breakout": {
-      "open": {
-        "side": -1,
-        "entry": 45417.23046875,
-        "entry_t": 1796414400,
-        "last_t": 1796774400,
-        "atr": 2297.132726845448,
-        "stop": 48862.92955901817,
-        "target": 38525.832288213656,
-        "max_hold": 30,
-        "bars_held": 25,
-        "opened": "2026-12-04 20:00 UTC",
-        "shadow": false
-      },
+      "open": null,
       "last_signal_t": 1796414400,
       "trades": [
         {
@@ -192,10 +180,22 @@
           "R": 2.0,
           "shadow": false,
           "pnl_usd": 201.66
+        },
+        {
+          "slot": "BTC-4h-breakout",
+          "side": "SHORT",
+          "entry": 45417.2305,
+          "exit": 48862.9296,
+          "opened": "2026-12-04 20:00 UTC",
+          "closed": "2026-12-09 08:00 UTC",
+          "reason": "stop",
+          "R": -1.0,
+          "shadow": false,
+          "pnl_usd": -101.82
         }
       ],
       "mode": "active",
-      "mode_note": "Learning: 10/30 trades needed before any mode change."
+      "mode_note": "Learning: 11/30 trades needed before any mode change."
     },
     "BTC-1d-trend": {
       "open": null,
