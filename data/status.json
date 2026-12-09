@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08 20:25 UTC",
+  "updated_utc": "2026-12-09 05:42 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -8,27 +8,27 @@
       "change_1d_pct": 2.14
     },
     "GOLD": {
-      "date": "2026-12-07",
-      "close": 3784.8,
-      "change_1d_pct": 0.04
+      "date": "2026-12-08",
+      "close": 3797.1,
+      "change_1d_pct": 0.32
     }
   },
   "headlines": [
-    "AOC puts White House ambitions on hold with safer bet on Senate run",
-    "Woman dies after brick thrown at bus on Teesside",
-    "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
-    "Edwardian building to be replaced by 'glass box'",
+    "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
+    "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "Burnham to hold cross-party talks on social care ahead of review",
+    "Ferrari boss says controversial EV was launched in wrong colour",
     "Alexandria Ocasio-Cortez to run for Senate in 2028",
-    "Batman and Daredevil comic book author Frank Miller dies at 69",
-    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-    "School trust fined £140k for Russia sanction breach",
-    "Klitschko predicts victory for 'powerhouse' Joshua",
-    "Neglect arrests after child's body found in pond",
-    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-    "World on borrowed time with AI safety, Microsoft warns",
-    "Call to speed up botched insulation repairs over fears it could take 10 years",
-    "'Don't go without', says council in festive food offer",
-    "'Knock louder!' - Parcel delivery firms may face stricter rules"
+    "'It took over my brain': The hidden impact of neighbour noise",
+    "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+    "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+    "Councils say local government shake-up has cost millions and delayed decisions",
+    "More universities at risk of going bust, report says",
+    "Ferrari boss says controversial EV was launched in wrong colour",
+    "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+    "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+    "A resurgence for the soap that grows on trees",
+    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China"
   ],
   "ideas": [
     {
@@ -61,7 +61,7 @@
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
       "BTC": 48.3,
-      "GOLD": 57.7
+      "GOLD": 57.8
     }
   }
 }

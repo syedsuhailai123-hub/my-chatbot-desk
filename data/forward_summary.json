@@ -1,21 +1,21 @@
 {
-  "updated_utc": "2026-12-08 20:25 UTC",
+  "updated_utc": "2026-12-09 05:42 UTC",
   "forward_start_utc": "2026-11-08 18:00 UTC",
   "rules_unchanged": true,
   "status": "WAITING: 27 of 40 trades needed",
-  "net_pnl_usd": 133.04,
+  "net_pnl_usd": 133.08,
   "return_pct": 1.33,
   "closed_trades": 27,
   "win_rate_pct": 37.0,
   "profit_factor": 1.15,
   "avg_R": 0.103,
   "max_drawdown_pct": -2.49,
-  "buy_and_hold_since_start_pct": -7.14,
+  "buy_and_hold_since_start_pct": -6.99,
   "open_position": {
     "side": "LONG",
     "entry": 3792.1,
-    "stop": 3749.16,
-    "target": 3877.68,
+    "stop": 3749.17,
+    "target": 3877.67,
     "opened_utc": "2026-12-07 02:00 UTC"
   },
   "criteria": {
