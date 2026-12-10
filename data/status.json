@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-09 20:55 UTC",
+  "updated_utc": "2026-12-10 09:34 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-08",
-      "close": 47297.52,
-      "change_1d_pct": -0.22
+      "date": "2026-12-09",
+      "close": 50420.13,
+      "change_1d_pct": 6.6
     },
     "GOLD": {
-      "date": "2026-12-08",
-      "close": 3797.1,
-      "change_1d_pct": 0.32
+      "date": "2026-12-09",
+      "close": 3801.8,
+      "change_1d_pct": 0.12
     }
   },
   "headlines": [
-    "Authorities warn adding BBC levy to council tax could see non-payment rise",
-    "Boys charged with murder of woman on bus appear in court",
-    "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-    "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-    "Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'",
-    "National Insurance numbers stolen in Hargreaves Lansdown cyber-attack",
-    "Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison",
-    "Businesses told to patch systems over vulnerability in Microsoft software",
-    "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-    "Boy, 4, found dead in pond named by police",
+    "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+    "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+    "Former BBC rugby union correspondent Ian Robertson dies, aged 81",
+    "Former boxer Katie Taylor honoured with Sports Personality Lifetime Achievement award",
+    "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+    "Indian state races to fight spread of deadly Nipah virus",
+    "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+    "Bowel mesh scandal patients in chronic pain still waiting for treatment",
+    "'I thought I was going to drown': Factory worker's ordeal in pit of cheese waste",
+    "'I want to be Self, not Littler' - meet darts' new teenage prodigy",
     "UK government drops JCB from event after claims it sold diggers to Russia",
-    "Fed raises interest rates as Trump demands a cut - here's what it means",
-    "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-    "Why the US central bank has raised interest rates despite Trump's call for cuts",
-    "Businesses told to patch systems over vulnerability in Microsoft software"
+    "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+    "What Jensen Huang's $1 Nvidia salary actually means",
+    "Can you trim your Christmas food bill?",
+    "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal"
   ],
   "ideas": [
     {
@@ -60,8 +60,8 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.3,
-      "GOLD": 57.8
+      "BTC": 48.4,
+      "GOLD": 57.9
     }
   }
 }
