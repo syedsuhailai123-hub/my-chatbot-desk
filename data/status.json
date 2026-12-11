@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-11 03:25 UTC",
+  "updated_utc": "2026-12-11 20:51 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-09",
-      "close": 50420.13,
-      "change_1d_pct": 6.6
+      "date": "2026-12-10",
+      "close": 46876.63,
+      "change_1d_pct": -7.03
     },
     "GOLD": {
       "date": "2026-12-10",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Government investigating breach appearing to expose royals and ex-PMs' passports",
-    "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-    "Chris Mason: Five big moments for PM before Christmas break",
-    "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-    "I was in excruciating pain for years but doctors asked if it was all in my head",
-    "Don McLean, singer of American Pie, dies at 81",
-    "Is a white Christmas forecast for the UK this year?",
-    "Worst A&Es for corridor care revealed - is your local hospital one of them?",
-    "The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'",
-    "Watch: BBC inside court as Thomas Markle pleads not guilty",
-    "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-    "Why packaging is becoming collectable",
-    "Should you always go to work socials?",
+    "Burnham releases list of 54 events showing dealings with Manchester City",
+    "Senate moves closer to averting US government shutdown",
+    "Catherine hosts annual royal carol service at Westminster Abbey",
+    "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+    "Eritreans flee to the mountains as military call-up intensifies",
+    "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+    "Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas",
+    "Who is 'ethical hacker' behind apparent passport details leak?",
+    "Labour Party systems offline over weekend after data hack",
+    "No decision has been made on BBC funding yet, says Burnham",
+    "Oil price falls to lowest since August on US-Iran war peace hopes",
     "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "Woman claims £12m lottery prize after ticket thrown in bin"
+    "NHS contract with Palantir to cost three times original estimate",
+    "We are championing 'overlooked' independent businesses",
+    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales"
   ],
   "ideas": [
     {
