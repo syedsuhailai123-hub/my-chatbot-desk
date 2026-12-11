@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10 09:34 UTC",
+  "updated_utc": "2026-12-11 03:25 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -8,27 +8,27 @@
       "change_1d_pct": 6.6
     },
     "GOLD": {
-      "date": "2026-12-09",
-      "close": 3801.8,
-      "change_1d_pct": 0.12
+      "date": "2026-12-10",
+      "close": 3745.8,
+      "change_1d_pct": -1.47
     }
   },
   "headlines": [
-    "Every pregnant woman in England to have named midwifery team in maternity overhaul",
-    "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-    "Former BBC rugby union correspondent Ian Robertson dies, aged 81",
-    "Former boxer Katie Taylor honoured with Sports Personality Lifetime Achievement award",
-    "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-    "Indian state races to fight spread of deadly Nipah virus",
-    "'King of Europe' - Mbappe stars under 'classic Mourinho'",
-    "Bowel mesh scandal patients in chronic pain still waiting for treatment",
-    "'I thought I was going to drown': Factory worker's ordeal in pit of cheese waste",
-    "'I want to be Self, not Littler' - meet darts' new teenage prodigy",
-    "UK government drops JCB from event after claims it sold diggers to Russia",
-    "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-    "What Jensen Huang's $1 Nvidia salary actually means",
-    "Can you trim your Christmas food bill?",
-    "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal"
+    "Government investigating breach appearing to expose royals and ex-PMs' passports",
+    "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "Chris Mason: Five big moments for PM before Christmas break",
+    "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+    "I was in excruciating pain for years but doctors asked if it was all in my head",
+    "Don McLean, singer of American Pie, dies at 81",
+    "Is a white Christmas forecast for the UK this year?",
+    "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+    "The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'",
+    "Watch: BBC inside court as Thomas Markle pleads not guilty",
+    "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "Why packaging is becoming collectable",
+    "Should you always go to work socials?",
+    "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+    "Woman claims £12m lottery prize after ticket thrown in bin"
   ],
   "ideas": [
     {
@@ -61,7 +61,7 @@
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
       "BTC": 48.4,
-      "GOLD": 57.9
+      "GOLD": 57.7
     }
   }
 }
