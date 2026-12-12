@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-11 20:51 UTC",
+  "updated_utc": "2026-12-12 11:04 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-10",
-      "close": 46876.63,
-      "change_1d_pct": -7.03
+      "date": "2026-12-11",
+      "close": 46930.45,
+      "change_1d_pct": 0.11
     },
     "GOLD": {
-      "date": "2026-12-10",
-      "close": 3745.8,
-      "change_1d_pct": -1.47
+      "date": "2026-12-11",
+      "close": 3743.7,
+      "change_1d_pct": -0.06
     }
   },
   "headlines": [
-    "Burnham releases list of 54 events showing dealings with Manchester City",
-    "Senate moves closer to averting US government shutdown",
-    "Catherine hosts annual royal carol service at Westminster Abbey",
-    "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-    "Eritreans flee to the mountains as military call-up intensifies",
-    "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-    "Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas",
-    "Who is 'ethical hacker' behind apparent passport details leak?",
-    "Labour Party systems offline over weekend after data hack",
-    "No decision has been made on BBC funding yet, says Burnham",
-    "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "NHS contract with Palantir to cost three times original estimate",
-    "We are championing 'overlooked' independent businesses",
-    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales"
+    "Australia face battle to save first Test against New Zealand",
+    "Sports presenter Mike Bushell leaving BBC after 37 years",
+    "Tributes to world's oldest person after death at 117",
+    "Moment blast rips through Serbia explosives factory",
+    "Is teenage superstar Lamine Yamal at risk of burnout?",
+    "Gotye sues Doechii over sample from Somebody That I Used To Know",
+    "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "Busy schedule exposes Liverpool squad - will they act in January?",
+    "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "Free kids' Christmas events at 'challenging time'",
+    "Food bank fears closure could lead to shoplifting",
+    "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "Recycling centre looking to make Christmas more affordable",
+    "Mechanics warn social media DIY car repairs can be dangerous"
   ],
   "ideas": [
     {
@@ -60,8 +60,8 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.4,
-      "GOLD": 57.7
+      "BTC": 48.5,
+      "GOLD": 57.6
     }
   }
 }
