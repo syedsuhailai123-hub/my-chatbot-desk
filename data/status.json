@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12 11:04 UTC",
+  "updated_utc": "2026-12-13 02:53 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Australia face battle to save first Test against New Zealand",
-    "Sports presenter Mike Bushell leaving BBC after 37 years",
-    "Tributes to world's oldest person after death at 117",
-    "Moment blast rips through Serbia explosives factory",
-    "Is teenage superstar Lamine Yamal at risk of burnout?",
-    "Gotye sues Doechii over sample from Somebody That I Used To Know",
+    "Escaped tiger recaptured alive in India after a week on loose",
+    "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
+    "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+    "'My plan will reverse austerity' and 'Levy fears'",
+    "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+    "How to keep your parcels safe from thieves ahead of Christmas",
+    "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
+    "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+    "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+    "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
     "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "Busy schedule exposes Liverpool squad - will they act in January?",
-    "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
-    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
     "Free kids' Christmas events at 'challenging time'",
     "Food bank fears closure could lead to shoplifting",
-    "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "Recycling centre looking to make Christmas more affordable",
-    "Mechanics warn social media DIY car repairs can be dangerous"
+    "Lego owner set to take over UK theme park giant",
+    "Recycling centre looking to make Christmas more affordable"
   ],
   "ideas": [
     {
