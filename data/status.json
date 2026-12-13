@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-13 02:53 UTC",
+  "updated_utc": "2026-12-13 17:38 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-11",
-      "close": 46930.45,
-      "change_1d_pct": 0.11
+      "date": "2026-12-12",
+      "close": 47602.06,
+      "change_1d_pct": 1.43
     },
     "GOLD": {
       "date": "2026-12-11",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Escaped tiger recaptured alive in India after a week on loose",
-    "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
-    "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
-    "'My plan will reverse austerity' and 'Levy fears'",
-    "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-    "How to keep your parcels safe from thieves ahead of Christmas",
-    "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
-    "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-    "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
-    "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
-    "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "Free kids' Christmas events at 'challenging time'",
-    "Food bank fears closure could lead to shoplifting",
-    "Lego owner set to take over UK theme park giant",
-    "Recycling centre looking to make Christmas more affordable"
+    "Wife's tip sparks Scutt fightback & Dekker downs Dobey",
+    "Merit in BBC being funded by everyone but council tax idea 'not great', director general says",
+    "TV actor Lee Majors dies aged 87",
+    "Lacey Turner quit Strictly with suspected broken rib",
+    "Archbishop of Westminster Richard Moth to become Cardinal",
+    "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
+    "Ten-year plan will repair 'social vandalism' of austerity, says PM",
+    "Should Everyone Pay For The BBC?",
+    "Widespread damage seen in town of Baric after factory explosion",
+    "Republicans win last two House seats of midterms following Louisiana runoffs",
+    "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+    "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+    "Too few applying for £350 heating subsidy, says MP",
+    "Palace warning over Andrew bankers' North Korea links",
+    "How to keep your parcels safe from thieves ahead of Christmas"
   ],
   "ideas": [
     {
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.5,
+      "BTC": 48.6,
       "GOLD": 57.6
     }
   }
