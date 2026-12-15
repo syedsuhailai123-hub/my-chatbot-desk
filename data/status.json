@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-14 07:51 UTC",
+  "updated_utc": "2026-12-15 05:04 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -8,27 +8,27 @@
       "change_1d_pct": -0.03
     },
     "GOLD": {
-      "date": "2026-12-11",
-      "close": 3743.7,
-      "change_1d_pct": -0.06
+      "date": "2026-12-14",
+      "close": 3689.6,
+      "change_1d_pct": -1.45
     }
   },
   "headlines": [
-    "Battles England must win to have any chance of beating SA",
-    "Bills deny Packers as 49ers book play-off spot - NFL week 14",
-    "'Brain team & the professor' - how Hull City are defying the odds",
-    "Nigeria ranks world's second-deadliest conflict zone after Ukraine",
-    "The Papers: 'I will call out Putin' and 'Kane hits target'",
-    "Customers pay thousands for garden rooms that were never built",
-    "Watch Joanne Young in BBC interview: 'I could have died'",
-    "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone",
-    "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-    "Trump to host new Israeli PM in Florida next week",
-    "Would you charge guests for a Christmas meal?",
-    "Christmas easier for families in need thanks to donations, charity says",
-    "Anthropic boss says 'we don't know how' AI models work",
-    "BP agrees $3.6bn deal to exit North Sea after 60 years",
-    "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out"
+    "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+    "US signs trade deals with Vietnam and India at G20",
+    "First major redesign of euro banknotes revealed",
+    "Guterres laments deepening conflict and division in farewell to United Nations",
+    "'I felt cursed': How vocal struggles shaped SOAK's most personal record",
+    "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+    "Equality body says it will not take action against Greens over 'Zionism is racism' motion",
+    "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
+    "Social care failings in England enough to make blood boil, says government review",
+    "US signs trade deals with Vietnam and India at G20",
+    "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+    "Will the Nvidia scandal help rival chip makers?",
+    "Billionaire Warren Buffett leaves millions for longtime employees",
+    "Investment firm AJ Bell latest to be hit by suspected cyber-attack"
   ],
   "ideas": [
     {
@@ -61,7 +61,7 @@
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
       "BTC": 48.6,
-      "GOLD": 57.6
+      "GOLD": 57.5
     }
   }
 }
