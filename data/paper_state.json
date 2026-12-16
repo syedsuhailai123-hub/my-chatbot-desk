@@ -1,5 +1,5 @@
 {
-  "equity": 10281.55738623445,
+  "equity": 10178.741812372105,
   "slots": {
     "BTC-1h-trend": {
       "open": null,
@@ -217,19 +217,7 @@
       "mode_note": "Learning: 0/30 trades needed before any mode change."
     },
     "GOLD-1h-reversion": {
-      "open": {
-        "side": 1,
-        "entry": 3676.5,
-        "entry_t": 1797418800,
-        "last_t": 1797418800,
-        "atr": 16.158319105322263,
-        "stop": 3652.2625213420165,
-        "target": 3724.974957315967,
-        "max_hold": 24,
-        "bars_held": 0,
-        "opened": "2026-12-16 11:00 UTC",
-        "shadow": false
-      },
+      "open": null,
       "last_signal_t": 1797418800,
       "trades": [
         {
@@ -267,10 +255,22 @@
           "R": -1.0,
           "shadow": false,
           "pnl_usd": -102.85
+        },
+        {
+          "slot": "GOLD-1h-reversion",
+          "side": "LONG",
+          "entry": 3676.5,
+          "exit": 3652.2625,
+          "opened": "2026-12-16 11:00 UTC",
+          "closed": "2026-12-16 13:00 UTC",
+          "reason": "stop",
+          "R": -1.0,
+          "shadow": false,
+          "pnl_usd": -102.82
         }
       ],
       "mode": "active",
-      "mode_note": "Learning: 3/30 trades needed before any mode change."
+      "mode_note": "Learning: 4/30 trades needed before any mode change."
     },
     "GOLD-1d-breakout": {
       "open": null,

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16 12:22 UTC",
+  "updated_utc": "2026-12-16 21:43 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -15,20 +15,20 @@
   },
   "headlines": [
     "First look: A fairy-tale comedy about a troll, a ghost and a witch",
-    "Tommy Robinson given suspended jail sentence for harassing journalists",
-    "Newcastle United announce plan to build new stadium",
-    "Banksy unveils mysterious new artwork in Wales",
-    "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-    "'Agonising wait' for families of miners trapped in India's West Bengal",
-    "How a welfare check by a benefits officer uncovered a woman's murder",
-    "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
-    "'Nonsense' - clubs frustrated by potential Man City January transfers",
-    "Burnham warns AI-led cyber attacks could target bank accounts",
-    "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-    "Is Christmas more expensive this year?",
-    "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-    "Government to propose £150 fee on all households to fund BBC",
-    "Tesco plans grocery deliveries by drone"
+    "New BBC licence fee plan for every household set out by culture secretary",
+    "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+    "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+    "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "Police drop assault investigation into MP",
+    "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
+    "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+    "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+    "Man who plotted terror attacks jailed for 20 years",
+    "New BBC licence fee plan for every household set out by culture secretary",
+    "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "Two arrested in fraud investigation at Evri",
+    "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+    "Travelodge criticised for ending bookings for rough sleepers"
   ],
   "ideas": [
     {
