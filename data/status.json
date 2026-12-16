@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-15 05:04 UTC",
+  "updated_utc": "2026-12-16 01:09 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-13",
-      "close": 47585.77,
-      "change_1d_pct": -0.03
+      "date": "2026-12-14",
+      "close": 45696.64,
+      "change_1d_pct": -3.97
     },
     "GOLD": {
       "date": "2026-12-14",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-    "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-    "US signs trade deals with Vietnam and India at G20",
-    "First major redesign of euro banknotes revealed",
-    "Guterres laments deepening conflict and division in farewell to United Nations",
-    "'I felt cursed': How vocal struggles shaped SOAK's most personal record",
-    "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
-    "Equality body says it will not take action against Greens over 'Zionism is racism' motion",
-    "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
-    "Social care failings in England enough to make blood boil, says government review",
-    "US signs trade deals with Vietnam and India at G20",
-    "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
-    "Will the Nvidia scandal help rival chip makers?",
-    "Billionaire Warren Buffett leaves millions for longtime employees",
-    "Investment firm AJ Bell latest to be hit by suspected cyber-attack"
+    "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+    "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+    "Tesco plans grocery deliveries by drone",
+    "US immigration agent charged with murder over Alex Pretti shooting",
+    "The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'",
+    "Cherki's perfect response serves as reminder of magical talent",
+    "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+    "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+    "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+    "Russia and Ukraine begin largest prisoner exchange of the war",
+    "Tesco plans grocery deliveries by drone",
+    "Credit union closes as members' savings returned",
+    "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+    "Families rethink festive spend as budgets tighten",
+    "Mis-sold car finance scheme scrapped - what happens now?"
   ],
   "ideas": [
     {
