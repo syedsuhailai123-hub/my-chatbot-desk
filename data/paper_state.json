@@ -217,8 +217,20 @@
       "mode_note": "Learning: 0/30 trades needed before any mode change."
     },
     "GOLD-1h-reversion": {
-      "open": null,
-      "last_signal_t": 1796418000,
+      "open": {
+        "side": 1,
+        "entry": 3676.5,
+        "entry_t": 1797418800,
+        "last_t": 1797418800,
+        "atr": 16.158319105322263,
+        "stop": 3652.2625213420165,
+        "target": 3724.974957315967,
+        "max_hold": 24,
+        "bars_held": 0,
+        "opened": "2026-12-16 11:00 UTC",
+        "shadow": false
+      },
+      "last_signal_t": 1797418800,
       "trades": [
         {
           "slot": "GOLD-1h-reversion",
