@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16 21:43 UTC",
+  "updated_utc": "2026-12-17 02:23 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -8,27 +8,27 @@
       "change_1d_pct": -3.2
     },
     "GOLD": {
-      "date": "2026-12-15",
-      "close": 3738.1,
-      "change_1d_pct": 1.31
+      "date": "2026-12-16",
+      "close": 3638.8,
+      "change_1d_pct": -2.66
     }
   },
   "headlines": [
     "First look: A fairy-tale comedy about a troll, a ghost and a witch",
-    "New BBC licence fee plan for every household set out by culture secretary",
-    "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-    "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+    "Two catchy songs, one familiar tune and a $10m dispute",
+    "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+    "Young Africans hired to play video games for Chinese players",
+    "'I panic at parties': How to cope with social anxiety at Christmas",
+    "Miscarriage of justice victims deserve payouts for failings, report urges",
+    "Robert Pattinson will be 'a rock star James Bond', director says",
+    "Britain's tap water is overwhelmingly safe. So why are some people worried?",
     "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-    "Police drop assault investigation into MP",
-    "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
-    "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
-    "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-    "Man who plotted terror attacks jailed for 20 years",
-    "New BBC licence fee plan for every household set out by culture secretary",
-    "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "Two arrested in fraud investigation at Evri",
+    "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
     "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "Travelodge criticised for ending bookings for rough sleepers"
+    "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    "My £83 a year pension forecast was a shock - it's never too late to start saving",
+    "Interest rate vote on knife-edge ahead of decision"
   ],
   "ideas": [
     {
@@ -61,7 +61,7 @@
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
       "BTC": 48.5,
-      "GOLD": 57.4
+      "GOLD": 57.3
     }
   }
 }
