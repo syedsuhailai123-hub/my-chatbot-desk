@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-17 02:23 UTC",
+  "updated_utc": "2026-12-17 09:47 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-15",
-      "close": 44234.39,
-      "change_1d_pct": -3.2
+      "date": "2026-12-16",
+      "close": 43988.54,
+      "change_1d_pct": -0.56
     },
     "GOLD": {
       "date": "2026-12-16",
@@ -15,20 +15,20 @@
   },
   "headlines": [
     "First look: A fairy-tale comedy about a troll, a ghost and a witch",
-    "Two catchy songs, one familiar tune and a $10m dispute",
-    "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-    "Young Africans hired to play video games for Chinese players",
-    "'I panic at parties': How to cope with social anxiety at Christmas",
-    "Miscarriage of justice victims deserve payouts for failings, report urges",
-    "Robert Pattinson will be 'a rock star James Bond', director says",
-    "Britain's tap water is overwhelmingly safe. So why are some people worried?",
-    "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-    "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-    "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-    "My £83 a year pension forecast was a shock - it's never too late to start saving",
-    "Interest rate vote on knife-edge ahead of decision"
+    "Nigeria hit by nationwide blackout after power grid collapse",
+    "Trump vetoes Epstein files bill minutes before deadline",
+    "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+    "The evolution of Arsenal - what is the next step for Arteta?",
+    "Poundland saved in last-minute rescue deal",
+    "The Spurs player who returned four months after brain surgery",
+    "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+    "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+    "Allianz Stadium to stage more events to boost revenue",
+    "Rising demand for charity's food and fuel vouchers",
+    "Poundland saved in last-minute rescue deal",
+    "What we know about Andy Burnham's 10-year plan",
+    "'Life saver' soft play centres close as costs rise",
+    "India and EU sign 'mother of all deals' as Trump reshapes global trade"
   ],
   "ideas": [
     {
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.5,
+      "BTC": 48.4,
       "GOLD": 57.3
     }
   }
