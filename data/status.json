@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18 18:53 UTC",
+  "updated_utc": "2026-12-18 22:46 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Debutant Coates, 20, beats two-time winner Wright",
-    "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+    "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "Russell leads Bath to record away win at Newcastle",
     "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-    "Afghan men jailed for train sex attack on girl, 14",
-    "Glasgow Carnival evacuated after people injured on ride",
-    "Middlesex & Cornish guilty of conduct breaches against female staff",
-    "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-    "Why Arsenal spent £850k to make Cushing head coach",
-    "Football regulator opens investigation into Hull City",
+    "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "Van Gerwen through and Coates beats Wright",
+    "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+    "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+    "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
+    "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+    "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "Gas bills to rise by £237 a year from January",
     "We have never seen this many cyber-attacks. This is why they're happening",
     "Bee Network fares frozen for whole of 2027",
     "Free activities for families over Christmas",
-    "Woman struggles to raise cash to keep elderly warm",
-    "Cartel of building firms overcharged for schools and hospitals, regulator says"
+    "Woman struggles to raise cash to keep elderly warm"
   ],
   "ideas": [
     {
