@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18 00:37 UTC",
+  "updated_utc": "2026-12-18 06:33 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -8,27 +8,27 @@
       "change_1d_pct": -0.56
     },
     "GOLD": {
-      "date": "2026-12-16",
-      "close": 3638.8,
-      "change_1d_pct": -2.66
+      "date": "2026-12-17",
+      "close": 3734.6,
+      "change_1d_pct": 2.63
     }
   },
   "headlines": [
     "A fairy-tale comedy about a troll, a ghost and a witch",
-    "Tragedy of a social media moderator in Spain and her family's fight for justice",
-    "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-    "Why some cyclists run red lights - and what could stop them",
-    "New Epstein files bill becomes law after US Congress overrides Trump veto",
-    "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-    "Third seed Price knocked out of World Championship",
-    "Vrancken's Hearts keep believing to secure landmark win",
-    "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-    "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+    "'Consensual' path to reforming House of Lords exists, PM tells BBC",
+    "Drivers risking lives for online views at illegal street races and car meets, police warn",
+    "'Judge me on the cost of living' says Burnham",
+    "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "The Papers: 'End of the peer show' and 'The King Lords it over PM'",
+    "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+    "Anthropic unveils hundreds of potential biological AI discoveries",
+    "Luigi Mangione faces up to life in prison at Friday sentencing",
+    "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+    "'Judge me on the cost of living' says PM",
+    "Crypto thefts soar past $9bn to new high, researchers say",
     "Amazon versus Walmart – the race for faster delivery",
     "Why some cyclists run red lights - and what could stop them",
-    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-    "Christmas joy for Poundland workers after jobs are saved"
+    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing"
   ],
   "ideas": [
     {
@@ -61,7 +61,7 @@
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
       "BTC": 48.4,
-      "GOLD": 57.3
+      "GOLD": 57.2
     }
   }
 }
