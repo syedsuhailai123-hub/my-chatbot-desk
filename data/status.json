@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-18 06:33 UTC",
+  "updated_utc": "2026-12-18 13:50 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-16",
-      "close": 43988.54,
-      "change_1d_pct": -0.56
+      "date": "2026-12-17",
+      "close": 44772.54,
+      "change_1d_pct": 1.78
     },
     "GOLD": {
       "date": "2026-12-17",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "A fairy-tale comedy about a troll, a ghost and a witch",
-    "'Consensual' path to reforming House of Lords exists, PM tells BBC",
-    "Drivers risking lives for online views at illegal street races and car meets, police warn",
-    "'Judge me on the cost of living' says Burnham",
-    "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-    "The Papers: 'End of the peer show' and 'The King Lords it over PM'",
-    "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-    "Anthropic unveils hundreds of potential biological AI discoveries",
+    "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
     "Luigi Mangione faces up to life in prison at Friday sentencing",
-    "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-    "'Judge me on the cost of living' says PM",
-    "Crypto thefts soar past $9bn to new high, researchers say",
-    "Amazon versus Walmart – the race for faster delivery",
-    "Why some cyclists run red lights - and what could stop them",
-    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing"
+    "Why has the King got involved in Burnham's Lords plan?",
+    "Arsenal to face PSG in Champions League play-off",
+    "Justin Timberlake tells documentary he was abused as a toddler",
+    "German states back commission to assess possible AfD ban",
+    "Eight people die as floods hit Tanzania's main city",
+    "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+    "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+    "At least 14 migrants dead as dinghy hits rocks off Italian island",
+    "Free activities for families over Christmas",
+    "Woman struggles to raise cash to keep elderly warm",
+    "Cartel of building firms overcharged for schools and hospitals, regulator says",
+    "We have never seen this many cyber-attacks. This is why they're happening",
+    "Flood of console sales for GTA 6 drives up UK shop sales"
   ],
   "ideas": [
     {
