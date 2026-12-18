@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17 21:12 UTC",
+  "updated_utc": "2026-12-18 00:37 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -15,20 +15,20 @@
   },
   "headlines": [
     "A fairy-tale comedy about a troll, a ghost and a witch",
+    "Tragedy of a social media moderator in Spain and her family's fight for justice",
+    "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+    "Why some cyclists run red lights - and what could stop them",
+    "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+    "Third seed Price knocked out of World Championship",
+    "Vrancken's Hearts keep believing to secure landmark win",
+    "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+    "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+    "Amazon versus Walmart – the race for faster delivery",
+    "Why some cyclists run red lights - and what could stop them",
+    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
     "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-    "US population grows at lowest rate since records began, as more people leave than enter",
-    "Medics viewed tiger attack victim's body without permission, inquest told",
-    "Watch: Plans to abolish the House of Lords prompts Palace statement",
-    "How debutant Tribe seized the day in the Bullring",
-    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "British equestrian stars 'blindsided' by Brisbane 2032 decision",
-    "Mahmood says deportation plan 'totally different' to Rwanda scheme",
-    "How MI5 stopped an Iran 'assassination' plot in London",
-    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "Christmas joy for Poundland workers after jobs are saved",
-    "US lawmakers vote to ban Chinese vehicle sales until 2042",
-    "Interest rates held at 4% in knife-edge vote but February rise possible",
-    "Poundland rescued in last-minute deal that will save more than 10,000 jobs"
+    "Christmas joy for Poundland workers after jobs are saved"
   ],
   "ideas": [
     {
