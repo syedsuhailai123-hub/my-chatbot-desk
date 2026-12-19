@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18 22:46 UTC",
+  "updated_utc": "2026-12-19 02:08 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -8,27 +8,27 @@
       "change_1d_pct": 1.78
     },
     "GOLD": {
-      "date": "2026-12-17",
-      "close": 3734.6,
-      "change_1d_pct": 2.63
+      "date": "2026-12-18",
+      "close": 3675.1,
+      "change_1d_pct": -1.59
     }
   },
   "headlines": [
-    "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "Russell leads Bath to record away win at Newcastle",
-    "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-    "Van Gerwen through and Coates beats Wright",
-    "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
-    "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-    "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
-    "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-    "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "'Check on your mates' - the parents calling for change after their son died on a night out",
+    "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
+    "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+    "You love your partner, but who wins the fight over where to spend Christmas?",
+    "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+    "Married at First Sight UK cast members urge Ofcom to investigate show",
+    "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+    "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "A little boy's thank you letter takes this Indian film to Oscars",
+    "Late Christmas shopping surge 'essential' says retail association",
     "Gas bills to rise by £237 a year from January",
     "We have never seen this many cyber-attacks. This is why they're happening",
     "Bee Network fares frozen for whole of 2027",
-    "Free activities for families over Christmas",
-    "Woman struggles to raise cash to keep elderly warm"
+    "Free activities for families over Christmas"
   ],
   "ideas": [
     {
@@ -61,7 +61,7 @@
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
       "BTC": 48.4,
-      "GOLD": 57.2
+      "GOLD": 57.1
     }
   }
 }
