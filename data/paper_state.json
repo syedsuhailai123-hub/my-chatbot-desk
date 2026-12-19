@@ -6,12 +6,12 @@
         "side": 1,
         "entry": 45615.53125,
         "entry_t": 1797613200,
-        "last_t": 1797642000,
+        "last_t": 1797660000,
         "atr": 549.090594452284,
         "stop": 44791.89535832158,
         "target": 47262.80303335685,
         "max_hold": 48,
-        "bars_held": 8,
+        "bars_held": 13,
         "opened": "2026-12-18 17:00 UTC",
         "shadow": false
       },
@@ -82,8 +82,20 @@
       "mode_note": "Learning: 5/30 trades needed before any mode change."
     },
     "BTC-4h-breakout": {
-      "open": null,
-      "last_signal_t": 1796414400,
+      "open": {
+        "side": 1,
+        "entry": 46896.26171875,
+        "entry_t": 1797638400,
+        "last_t": 1797638400,
+        "atr": 1086.9264978491794,
+        "stop": 45265.87197197623,
+        "target": 50157.04121229754,
+        "max_hold": 30,
+        "bars_held": 0,
+        "opened": "2026-12-19 00:00 UTC",
+        "shadow": false
+      },
+      "last_signal_t": 1797638400,
       "trades": [
         {
           "slot": "BTC-4h-breakout",

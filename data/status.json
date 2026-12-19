@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-19 02:08 UTC",
+  "updated_utc": "2026-12-19 07:52 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-17",
-      "close": 44772.54,
-      "change_1d_pct": 1.78
+      "date": "2026-12-18",
+      "close": 45702.83,
+      "change_1d_pct": 2.08
     },
     "GOLD": {
       "date": "2026-12-18",
-      "close": 3675.1,
-      "change_1d_pct": -1.59
+      "close": 3677.9,
+      "change_1d_pct": -1.52
     }
   },
   "headlines": [
-    "'Check on your mates' - the parents calling for change after their son died on a night out",
+    "Fernandez v Cherki - Man City's revolving door at number 10",
+    "Muller helps Vancouver Whitecaps win first MLS Cup",
+    "US says thousands of Somali refugees could be deported",
+    "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
     "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
-    "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-    "You love your partner, but who wins the fight over where to spend Christmas?",
-    "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-    "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-    "Married at First Sight UK cast members urge Ofcom to investigate show",
-    "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-    "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-    "A little boy's thank you letter takes this Indian film to Oscars",
+    "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "Fiji extends state of disaster as El Niño fuels severe drought",
+    "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+    "Release of new Epstein files face uncertain path even with new law, legal experts say",
+    "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "Is it still affordable to study in Bristol?",
+    "Flat owners complain about 'unfair' service charges",
+    "What's your total Christmas present spend?",
     "Late Christmas shopping surge 'essential' says retail association",
-    "Gas bills to rise by £237 a year from January",
-    "We have never seen this many cyber-attacks. This is why they're happening",
-    "Bee Network fares frozen for whole of 2027",
-    "Free activities for families over Christmas"
+    "Gas bills to rise by £237 a year from January"
   ],
   "ideas": [
     {
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.4,
+      "BTC": 48.3,
       "GOLD": 57.1
     }
   }

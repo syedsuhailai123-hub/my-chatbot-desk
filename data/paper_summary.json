@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19 02:08 UTC",
+  "updated_utc": "2026-12-19 07:52 UTC",
   "equity": 10178.74,
   "slots": {
     "BTC-1h-trend": {
@@ -22,7 +22,13 @@
       "trades": 11,
       "win_rate_pct": 45.5,
       "avg_R": 0.364,
-      "open": null
+      "open": {
+        "side": "LONG",
+        "entry": 46896.26,
+        "stop": 45265.87,
+        "target": 50157.04,
+        "shadow": false
+      }
     },
     "BTC-1d-trend": {
       "mode": "active",
