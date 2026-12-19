@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19 07:52 UTC",
+  "updated_utc": "2026-12-19 14:08 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,20 +14,20 @@
     }
   },
   "headlines": [
-    "Fernandez v Cherki - Man City's revolving door at number 10",
-    "Muller helps Vancouver Whitecaps win first MLS Cup",
-    "US says thousands of Somali refugees could be deported",
-    "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
-    "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
-    "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "Fiji extends state of disaster as El Niño fuels severe drought",
-    "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
-    "Release of new Epstein files face uncertain path even with new law, legal experts say",
-    "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "Three dead in Londonderry house fire",
+    "Funeral home worker Sevada aiming to shock Littler",
+    "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+    "Sydney to host William's environmental Earthshot Prize in 2027",
+    "Glasgow carnival ride horror 'was like a car crash'",
+    "Dune apologises for costume designer's comments after China premiere cancelled",
+    "Door 'even more closed' on Endrick exit - Mourinho",
+    "Nandy's business class flights to World Cup cost £25,000, BBC learns",
+    "Cambridge chancellor denies misconduct towards students after university investigation",
+    "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+    "Late Christmas shopping surge 'essential' says retail association",
     "Is it still affordable to study in Bristol?",
     "Flat owners complain about 'unfair' service charges",
     "What's your total Christmas present spend?",
-    "Late Christmas shopping surge 'essential' says retail association",
     "Gas bills to rise by £237 a year from January"
   ],
   "ideas": [
