@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20 18:20 UTC",
+  "updated_utc": "2026-12-20 22:22 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,16 +14,16 @@
     }
   },
   "headlines": [
-    "Spurs make WSL strides as Man Utd seek forward power",
-    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-    "Moyes questions desire as Everton's season continues to drift",
-    "England still 'miles off' despite SA win - Root",
-    "Scratch golfer Drayton reaches third round on debut",
-    "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-    "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-    "Briefings against King over Lords plan must stop, says No 10",
+    "Match of the Day",
     "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "Vance calls out hecklers as he's booed at conservative conference",
+    "Bundesliga",
+    "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+    "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+    "Ipswich sack manager O'Neil after just six months",
+    "'Dunesday' helps smash US box office record with $465m weekend",
+    "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+    "Briefings against King over Lords plan must stop, says No 10",
+    "Man Utd bottom of the table at Christmas - what does history tell us?",
     "Iran bans sale of GTA 6 over violence and nudity",
     "BBQ was used to heat home, fire service says",
     "The food banks relieving Christmas anxiety",
