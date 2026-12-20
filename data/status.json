@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-20 06:17 UTC",
+  "updated_utc": "2026-12-20 13:17 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-18",
-      "close": 45702.83,
-      "change_1d_pct": 2.08
+      "date": "2026-12-19",
+      "close": 47046.84,
+      "change_1d_pct": 2.94
     },
     "GOLD": {
       "date": "2026-12-18",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Dozens injured as Israel anti-government protests turn violent",
-    "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
-    "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "Vance calls out hecklers as he's booed at conservative conference",
-    "When is the 2026 winter solstice, and what does it mean?",
-    "Serbia seeks international help to investigate factory explosion",
-    "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-    "Jack Lowden would have made a tremendous Bond, says Slow Horses author",
-    "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
-    "This family share a home with young offenders - and say it's tougher than regular prison",
-    "Late Christmas shopping surge 'essential' says retail association",
-    "Is it still affordable to study in Bristol?",
-    "Flat owners complain about 'unfair' service charges",
-    "What's your total Christmas present spend?",
-    "Gas bills to rise by £237 a year from January"
+    "Two men held after British man's death in Pakistan",
+    "Seven arrested after teenager injured in suspected shooting",
+    "Briefings against King over Lords plan must stop, says No 10",
+    "Jordan executes three men over deadly church shooting",
+    "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+    "Two men die on M6 after lorry hits broken-down van",
+    "Iran bans sale of GTA 6 over violence and nudity",
+    "New Zealand declare to set up thrilling finish v Australia",
+    "From Achilles rupture to gold - Sawyers' remarkable comeback",
+    "Doctors could have saved my husband's life - but they let him die",
+    "Iran bans sale of GTA 6 over violence and nudity",
+    "BBQ was used to heat home, fire service says",
+    "The food banks relieving Christmas anxiety",
+    "I asked an AI bot to make my phone calls. Here's what happened",
+    "Late Christmas shopping surge 'essential' says retail association"
   ],
   "ideas": [
     {
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.3,
+      "BTC": 48.4,
       "GOLD": 57.1
     }
   }
