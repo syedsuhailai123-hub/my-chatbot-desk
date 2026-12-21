@@ -1,34 +1,22 @@
 {
-  "updated_utc": "2026-12-21 08:51 UTC",
-  "equity": 10382.32,
+  "updated_utc": "2026-12-21 18:56 UTC",
+  "equity": 10484.06,
   "slots": {
     "BTC-1h-trend": {
       "mode": "active",
-      "mode_note": "Learning: 6/30 trades needed before any mode change.",
-      "trades": 6,
-      "win_rate_pct": 50.0,
-      "avg_R": 0.5,
-      "open": {
-        "side": "SHORT",
-        "entry": 46370.94,
-        "stop": 46887.45,
-        "target": 45337.92,
-        "shadow": false
-      }
+      "mode_note": "Learning: 7/30 trades needed before any mode change.",
+      "trades": 7,
+      "win_rate_pct": 57.1,
+      "avg_R": 0.714,
+      "open": null
     },
     "BTC-4h-breakout": {
       "mode": "active",
-      "mode_note": "Learning: 11/30 trades needed before any mode change.",
-      "trades": 11,
-      "win_rate_pct": 45.5,
-      "avg_R": 0.364,
-      "open": {
-        "side": "LONG",
-        "entry": 46896.26,
-        "stop": 45265.87,
-        "target": 50157.04,
-        "shadow": false
-      }
+      "mode_note": "Learning: 12/30 trades needed before any mode change.",
+      "trades": 12,
+      "win_rate_pct": 41.7,
+      "avg_R": 0.25,
+      "open": null
     },
     "BTC-1d-trend": {
       "mode": "active",
@@ -56,6 +44,30 @@
     }
   },
   "recent_trades": [
+    {
+      "slot": "BTC-1h-trend",
+      "side": "SHORT",
+      "entry": 46370.9414,
+      "exit": 45337.9171,
+      "opened": "2026-12-20 21:00 UTC",
+      "closed": "2026-12-21 08:00 UTC",
+      "reason": "target",
+      "R": 2.0,
+      "shadow": false,
+      "pnl_usd": 207.65
+    },
+    {
+      "slot": "BTC-4h-breakout",
+      "side": "LONG",
+      "entry": 46896.2617,
+      "exit": 45265.872,
+      "opened": "2026-12-19 00:00 UTC",
+      "closed": "2026-12-21 08:00 UTC",
+      "reason": "stop",
+      "R": -1.0,
+      "shadow": false,
+      "pnl_usd": -105.9
+    },
     {
       "slot": "BTC-1h-trend",
       "side": "LONG",
@@ -271,30 +283,6 @@
       "R": 2.0,
       "shadow": false,
       "pnl_usd": 195.96
-    },
-    {
-      "slot": "GOLD-1h-reversion",
-      "side": "LONG",
-      "entry": 3999.7,
-      "exit": 3979.7086,
-      "opened": "2026-11-12 00:00 UTC",
-      "closed": "2026-11-12 02:00 UTC",
-      "reason": "stop",
-      "R": -1.0,
-      "shadow": false,
-      "pnl_usd": -98.97
-    },
-    {
-      "slot": "BTC-4h-breakout",
-      "side": "SHORT",
-      "entry": 73138.1797,
-      "exit": 74526.5352,
-      "opened": "2026-11-10 12:00 UTC",
-      "closed": "2026-11-11 16:00 UTC",
-      "reason": "stop",
-      "R": -1.0,
-      "shadow": false,
-      "pnl_usd": -99.97
     }
   ]
 }

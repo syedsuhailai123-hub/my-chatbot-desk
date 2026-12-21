@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21 08:51 UTC",
+  "updated_utc": "2026-12-21 18:56 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "New Zealand pull off last-gasp win over Australia",
-    "Councils confident they can offer all rough sleepers route off street by Christmas",
-    "Drying clothes indoors? Three expert tips to get the most out of your dehumidifier",
-    "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-    "Panthers and Jags clinch division titles - NFL week 15",
-    "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
-    "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-    "Professional & disciplined England is just what was needed - Agnew",
-    "Husband of Joanne Young to be sentenced for drugging and raping her over 13 years",
-    "Hundreds given free meals at Christmas event",
-    "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "We're optimistic about the new Spanish government",
-    "'Dunesday' helps smash US box office record with $465m weekend",
-    "Iran bans sale of GTA 6 over violence and nudity"
+    "Cambridge chancellor asked to step back after misconduct allegations",
+    "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+    "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+    "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+    "Listen: Andrew heard in background of 'hostile threat' 999 call",
+    "Thousands without power in northwest US as winter storm threatens Christmas travel",
+    "Beirut port blast judge issues new arrest warrants for former senior officials",
+    "Pizza delivery driver Gawlas makes slice of darts history",
+    "Two rides shut down by inspectors day before Glasgow carnival accident",
+    "'There is hope and there is a life after this' - Joanne Young speaks after sentencing",
+    "China vows measures against US laws to restrict AI chip exports",
+    "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "South East Water shareholders exploring possible sale",
+    "Controversial park homes fee could be scrapped",
+    "Hundreds given free meals at Christmas event"
   ],
   "ideas": [
     {
