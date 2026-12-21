@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-21 02:01 UTC",
+  "updated_utc": "2026-12-21 08:51 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-19",
-      "close": 47046.84,
-      "change_1d_pct": 2.94
+      "date": "2026-12-20",
+      "close": 46406.33,
+      "change_1d_pct": -1.36
     },
     "GOLD": {
       "date": "2026-12-18",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'",
-    "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them",
-    "How much damage can a Christmas break actually do to your diet and fitness?",
-    "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-    "Watch: Tomasz Schafernaker presents his last forecast for BBC",
-    "Ipswich sack manager O'Neil after just six months",
+    "New Zealand pull off last-gasp win over Australia",
+    "Councils confident they can offer all rough sleepers route off street by Christmas",
+    "Drying clothes indoors? Three expert tips to get the most out of your dehumidifier",
+    "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+    "Panthers and Jags clinch division titles - NFL week 15",
     "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "Greaves makes history with comeback & Littler wins",
-    "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-    "Iran bans sale of GTA 6 over violence and nudity",
-    "BBQ was used to heat home, fire service says",
-    "The food banks relieving Christmas anxiety",
-    "I asked an AI bot to make my phone calls. Here's what happened",
-    "Late Christmas shopping surge 'essential' says retail association"
+    "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
+    "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+    "Professional & disciplined England is just what was needed - Agnew",
+    "Husband of Joanne Young to be sentenced for drugging and raping her over 13 years",
+    "Hundreds given free meals at Christmas event",
+    "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "We're optimistic about the new Spanish government",
+    "'Dunesday' helps smash US box office record with $465m weekend",
+    "Iran bans sale of GTA 6 over violence and nudity"
   ],
   "ideas": [
     {
