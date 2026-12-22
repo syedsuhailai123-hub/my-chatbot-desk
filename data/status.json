@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21 18:56 UTC",
+  "updated_utc": "2026-12-22 01:23 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Cambridge chancellor asked to step back after misconduct allegations",
-    "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
-    "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-    "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-    "Listen: Andrew heard in background of 'hostile threat' 999 call",
-    "Thousands without power in northwest US as winter storm threatens Christmas travel",
-    "Beirut port blast judge issues new arrest warrants for former senior officials",
-    "Pizza delivery driver Gawlas makes slice of darts history",
-    "Two rides shut down by inspectors day before Glasgow carnival accident",
-    "'There is hope and there is a life after this' - Joanne Young speaks after sentencing",
-    "China vows measures against US laws to restrict AI chip exports",
+    "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+    "Rain and wind forecast ahead of mild Christmas Day",
+    "Why I'm choosing to spend Christmas alone",
+    "New York City parents get a free night off just before the holidays",
+    "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+    "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+    "One rushed and one overturned - Aston Villa's red card chaos",
+    "'They could end up being your boss': The risks and rewards of workplace romances",
+    "Who has made Troy's Premier League team of the week?",
+    "Self, 17, wins thriller but Aspinall out of Worlds",
+    "'They could end up being your boss': The risks and rewards of workplace romances",
+    "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
     "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "South East Water shareholders exploring possible sale",
-    "Controversial park homes fee could be scrapped",
-    "Hundreds given free meals at Christmas event"
+    "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+    "South East Water shareholders exploring possible sale"
   ],
   "ideas": [
     {
