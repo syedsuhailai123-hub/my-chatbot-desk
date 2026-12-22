@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22 08:51 UTC",
+  "updated_utc": "2026-12-22 16:44 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Government borrows less than expected in November",
-    "Rooney to star in new BBC football quiz show",
-    "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-    "Catchin' Sachin - predicting when Root might break run-scoring record",
-    "The teenager capped by three countries and tipped to replace Kane",
-    "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-    "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "'I used to dread Christmas' - an athlete's experience of festive challenges",
-    "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
-    "The Papers:  'He has broken me' and 'Silence isn't an option'",
-    "Government borrows less than expected in November",
-    "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-    "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "Families to miss out on free Christmas holiday clubs",
-    "US passes bill to ban prediction market bets on death and war"
+    "Brook to come out of retirement to face Eubank in Manchester",
+    "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+    "Kerr to rejoin Chelsea - just six months after leaving",
+    "Six members of Maradona's medical team guilty of contributing to his death",
+    "Man convicted of threatening Andrew Mountbatten-Windsor",
+    "Burnham says men and boys need to call out abuse after Joanne Young case",
+    "Jude Bellingham takes his nan to civic honour ceremony",
+    "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "Festive 1p supermarket veg sale causes farmer fury",
+    "Festive 1p supermarket veg sale causes farmer fury",
+    "China and EU criticise US move to restrict AI chip exports",
+    "Roblox sued for 'empty promises' over child safety",
+    "UK government borrows less than expected in November",
+    "HMRC denies 'covering up' hack stealing 8.5 million people's data"
   ],
   "ideas": [
     {
