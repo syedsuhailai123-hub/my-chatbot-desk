@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23 09:56 UTC",
+  "updated_utc": "2026-12-23 17:15 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Joanne Young praised for 'remarkable' volunteering during court case",
-    "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-    "England retain Pope for final South Africa Tests",
-    "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-    "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-    "A broken jaw and a thriving business - why is Paul still fighting?",
-    "'What happened to us can happen today' -  Man Utd's relegation warning",
-    "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+    "Medals stolen from ex armed forces minister",
+    "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "Farage to receive state-funded armed security after increase in threats",
+    "Charli XCX denies 'hurtful' claims she ripped off another artist",
+    "Man jailed after abuse victim signalled stranger",
+    "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "Arsenal must 'minimise risk' to Saka - Arteta",
     "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-    "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
+    "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+    "Pet owners given more information on vet costs as reforms kick in",
+    "Anthropic's internal AI agents could cheat safety controls, report says",
+    "Why new US chip controls will be all but impossible to enforce",
     "Cost of living squeeze hitting foodbank donations",
-    "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-    "Why TV prices are beating inflation",
-    "Share Energy set to increase electricity prices by 21%",
-    "Festive 1p supermarket veg sale causes farmer fury"
+    "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic"
   ],
   "ideas": [
     {
