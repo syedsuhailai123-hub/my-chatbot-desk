@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23 17:15 UTC",
+  "updated_utc": "2026-12-23 22:55 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Medals stolen from ex armed forces minister",
-    "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-    "Finland says unmanned object shot down after crossing eastern border with Russia",
-    "Farage to receive state-funded armed security after increase in threats",
-    "Charli XCX denies 'hurtful' claims she ripped off another artist",
-    "Man jailed after abuse victim signalled stranger",
-    "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "Arsenal must 'minimise risk' to Saka - Arteta",
-    "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-    "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+    "Severe weather sweeps across US on busiest travel day before Christmas",
+    "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+    "Van Gerwen through but seeds tumble at Ally Pally",
+    "Two-day Christmas ceasefire between Ukraine and Russia begins",
+    "Woods to use career money exemption to play on 2027 Tour",
+    "West Brom 'great escape' hero Hoult dies aged 54",
+    "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
+    "BBC appeals to UN against Iran after being called 'military target'",
+    "Lord offers £50k for ex-minister's stolen medals",
+    "Only eight to go... Ronaldo nears historic landmark with cup final goal",
+    "Christmas hamper scheme marks 15th anniversary",
     "Pet owners given more information on vet costs as reforms kick in",
     "Anthropic's internal AI agents could cheat safety controls, report says",
     "Why new US chip controls will be all but impossible to enforce",
-    "Cost of living squeeze hitting foodbank donations",
-    "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic"
+    "Cost of living squeeze hitting foodbank donations"
   ],
   "ideas": [
     {
