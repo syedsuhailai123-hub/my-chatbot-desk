@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-23 02:18 UTC",
+  "updated_utc": "2026-12-23 09:56 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-21",
-      "close": 44984.32,
-      "change_1d_pct": -3.06
+      "date": "2026-12-22",
+      "close": 47983.52,
+      "change_1d_pct": 6.67
     },
     "GOLD": {
       "date": "2026-12-22",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "The night of football violence outside Villa Park that took three years to unpick",
-    "Exceptionally mild weather could break Christmas temperature records",
-    "Trump confirms deal to sell historic property near White House to his library foundation",
-    "How to enjoy playing family games at Christmas (no arguments necessary)",
-    "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-    "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-    "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-    "Severe weather threatens busy US holiday travel",
-    "Inside Trump's $25m deal to buy American Red Cross building",
-    "Anderson celebrates birthday with win over Smith",
+    "Joanne Young praised for 'remarkable' volunteering during court case",
+    "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+    "England retain Pope for final South Africa Tests",
+    "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+    "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+    "A broken jaw and a thriving business - why is Paul still fighting?",
+    "'What happened to us can happen today' -  Man Utd's relegation warning",
+    "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+    "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
+    "Cost of living squeeze hitting foodbank donations",
+    "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
     "Why TV prices are beating inflation",
     "Share Energy set to increase electricity prices by 21%",
-    "Festive 1p supermarket veg sale causes farmer fury",
-    "China and EU criticise US move to restrict AI chip exports",
-    "Roblox sued for 'empty promises' over child safety"
+    "Festive 1p supermarket veg sale causes farmer fury"
   ],
   "ideas": [
     {
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.5,
+      "BTC": 48.6,
       "GOLD": 56.9
     }
   }
