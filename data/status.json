@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-24 03:15 UTC",
+  "updated_utc": "2026-12-24 10:34 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-22",
-      "close": 47983.52,
-      "change_1d_pct": 6.67
+      "date": "2026-12-23",
+      "close": 46998.79,
+      "change_1d_pct": -2.05
     },
     "GOLD": {
       "date": "2026-12-23",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Final and biggest supermoon of 2026 brightens night sky around the world",
-    "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase",
-    "Farage taxes not being investigated by HMRC, Reform UK says",
-    "Severe weather sweeps across US on busiest travel day before Christmas",
-    "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
-    "Two-day Christmas ceasefire between Ukraine and Russia begins",
-    "The Papers:  'A fistful of memories and 'Have more babies'",
-    "US and China agree to extend trade truce by six months",
-    "Who died in 2026? Notable deaths of the year",
+    "Norwich to appoint Tomasson as interim head coach",
+    "UK could see one of its warmest Christmas Days on record",
+    "'Fighting on Christmas Day' - Cameron on Mayer rematch",
     "Drone restrictions introduced at over 150 UK defence sites",
-    "US and China agree to extend trade truce by six months",
-    "Christmas hamper scheme marks 15th anniversary",
-    "Pet owners given more information on vet costs as reforms kick in",
-    "Anthropic's internal AI agents could cheat safety controls, report says",
-    "Why new US chip controls will be all but impossible to enforce"
+    "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
+    "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "Medal thieves are scum of the earth, MP Carns says",
+    "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+    "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+    "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
+    "Chris Mason: Why a chart about disposable income helps explain politics now",
+    "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+    "Almost four out of 10 pints are short measures",
+    "Record numbers juggling two jobs, university says",
+    "Foodbank welcomes Christmas vouchers to help families"
   ],
   "ideas": [
     {
