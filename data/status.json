@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24 17:43 UTC",
+  "updated_utc": "2026-12-24 22:52 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-    "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-    "Belgium's king uses Christmas message to call for end to political crisis",
-    "Tube strike on New Year's Eve called off",
-    "Sale of Meta smart glasses banned in Netherlands",
-    "Man arrested after teenager found fatally stabbed at car accident scene",
-    "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-    "Smithfield Market holds Christmas Eve meat auction",
+    "Briton Cameron outpoints Mayer in enthralling title rematch",
+    "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+    "Christmas Eve storms bring flight chaos and flood warnings to US",
+    "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+    "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
     "Why talk of US military action against Cuba is growing",
-    "Is Barrett the biggest signing in Prem history?",
+    "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+    "Arsenal back in for Vinicius Jr - Friday's gossip",
+    "Draper won't make injury comeback in Australia",
+    "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
     "Sale of Meta smart glasses banned in Netherlands",
     "Council seeks to reassure people over bank details request",
     "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-    "US and China agree to extend trade truce by six months",
-    "Giant airship company goes into administration"
+    "US and China agree to extend trade truce by six months"
   ],
   "ideas": [
     {
