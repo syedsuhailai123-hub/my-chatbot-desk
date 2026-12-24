@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24 10:34 UTC",
+  "updated_utc": "2026-12-24 17:43 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Norwich to appoint Tomasson as interim head coach",
-    "UK could see one of its warmest Christmas Days on record",
-    "'Fighting on Christmas Day' - Cameron on Mayer rematch",
-    "Drone restrictions introduced at over 150 UK defence sites",
-    "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-    "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-    "Medal thieves are scum of the earth, MP Carns says",
-    "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-    "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-    "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
-    "Chris Mason: Why a chart about disposable income helps explain politics now",
-    "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-    "Almost four out of 10 pints are short measures",
-    "Record numbers juggling two jobs, university says",
-    "Foodbank welcomes Christmas vouchers to help families"
+    "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+    "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "Belgium's king uses Christmas message to call for end to political crisis",
+    "Tube strike on New Year's Eve called off",
+    "Sale of Meta smart glasses banned in Netherlands",
+    "Man arrested after teenager found fatally stabbed at car accident scene",
+    "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+    "Smithfield Market holds Christmas Eve meat auction",
+    "Why talk of US military action against Cuba is growing",
+    "Is Barrett the biggest signing in Prem history?",
+    "Sale of Meta smart glasses banned in Netherlands",
+    "Council seeks to reassure people over bank details request",
+    "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+    "US and China agree to extend trade truce by six months",
+    "Giant airship company goes into administration"
   ],
   "ideas": [
     {
