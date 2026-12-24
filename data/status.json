@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23 22:55 UTC",
+  "updated_utc": "2026-12-24 03:15 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -8,27 +8,27 @@
       "change_1d_pct": 6.67
     },
     "GOLD": {
-      "date": "2026-12-22",
-      "close": 3607.3,
-      "change_1d_pct": -0.79
+      "date": "2026-12-23",
+      "close": 3618.6,
+      "change_1d_pct": 0.31
     }
   },
   "headlines": [
+    "Final and biggest supermoon of 2026 brightens night sky around the world",
+    "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase",
+    "Farage taxes not being investigated by HMRC, Reform UK says",
     "Severe weather sweeps across US on busiest travel day before Christmas",
-    "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
-    "Van Gerwen through but seeds tumble at Ally Pally",
+    "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
     "Two-day Christmas ceasefire between Ukraine and Russia begins",
-    "Woods to use career money exemption to play on 2027 Tour",
-    "West Brom 'great escape' hero Hoult dies aged 54",
-    "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-    "BBC appeals to UN against Iran after being called 'military target'",
-    "Lord offers £50k for ex-minister's stolen medals",
-    "Only eight to go... Ronaldo nears historic landmark with cup final goal",
+    "The Papers:  'A fistful of memories and 'Have more babies'",
+    "US and China agree to extend trade truce by six months",
+    "Who died in 2026? Notable deaths of the year",
+    "Drone restrictions introduced at over 150 UK defence sites",
+    "US and China agree to extend trade truce by six months",
     "Christmas hamper scheme marks 15th anniversary",
     "Pet owners given more information on vet costs as reforms kick in",
     "Anthropic's internal AI agents could cheat safety controls, report says",
-    "Why new US chip controls will be all but impossible to enforce",
-    "Cost of living squeeze hitting foodbank donations"
+    "Why new US chip controls will be all but impossible to enforce"
   ],
   "ideas": [
     {
@@ -61,7 +61,7 @@
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
       "BTC": 48.6,
-      "GOLD": 56.9
+      "GOLD": 56.8
     }
   }
 }
