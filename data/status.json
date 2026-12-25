@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-25 03:05 UTC",
+  "updated_utc": "2026-12-25 10:29 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-23",
-      "close": 46998.79,
-      "change_1d_pct": -2.05
+      "date": "2026-12-24",
+      "close": 49187.5,
+      "change_1d_pct": 4.66
     },
     "GOLD": {
       "date": "2026-12-24",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
+    "Camilla to miss traditional service at Sandringham due to flu",
+    "UK records its mildest Christmas Day morning on record",
+    "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "Tribe out of tour after Christmas Eve eye surgery",
+    "The 26 best sports photos of 2026 - and the stories behind them",
+    "BBC Sport's big cricket quiz of the year",
+    "What is it like to play sport on Christmas Day?",
+    "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
     "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
-    "Royal Family to attend traditional Christmas service at Sandringham",
     "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-    "Christmas Eve storm bring flight chaos and flood warnings to US",
-    "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
-    "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-    "What it's like to work the Christmas shift - by those on the NHS front line",
-    "Why the world's seemingly unshakeable powers may be more fragile than they look",
-    "Paul knocked out before farcical KSI confrontation",
-    "Australian mainland set for first white Christmas in 20 years",
     "No turkey and a dip in the hot tub - living off-grid over the festive season",
+    "Christmas shows 'our fears can be met with hope beyond measure'",
     "Demand for cash jumps in Canada after cyber-attack warning",
     "Sale of Meta smart glasses banned in Netherlands",
-    "Council seeks to reassure people over bank details request",
-    "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover"
+    "Council seeks to reassure people over bank details request"
   ],
   "ideas": [
     {
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.6,
+      "BTC": 48.7,
       "GOLD": 56.7
     }
   }
