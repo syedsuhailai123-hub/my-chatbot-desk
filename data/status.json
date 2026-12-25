@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24 22:52 UTC",
+  "updated_utc": "2026-12-25 03:05 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -8,27 +8,27 @@
       "change_1d_pct": -2.05
     },
     "GOLD": {
-      "date": "2026-12-23",
-      "close": 3618.6,
-      "change_1d_pct": 0.31
+      "date": "2026-12-24",
+      "close": 3646.7,
+      "change_1d_pct": 0.78
     }
   },
   "headlines": [
-    "Briton Cameron outpoints Mayer in enthralling title rematch",
-    "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-    "Christmas Eve storms bring flight chaos and flood warnings to US",
-    "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-    "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-    "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-    "Why talk of US military action against Cuba is growing",
-    "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-    "Arsenal back in for Vinicius Jr - Friday's gossip",
-    "Draper won't make injury comeback in Australia",
-    "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+    "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
+    "Royal Family to attend traditional Christmas service at Sandringham",
+    "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+    "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
+    "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "What it's like to work the Christmas shift - by those on the NHS front line",
+    "Why the world's seemingly unshakeable powers may be more fragile than they look",
+    "Paul knocked out before farcical KSI confrontation",
+    "Australian mainland set for first white Christmas in 20 years",
+    "No turkey and a dip in the hot tub - living off-grid over the festive season",
+    "Demand for cash jumps in Canada after cyber-attack warning",
     "Sale of Meta smart glasses banned in Netherlands",
     "Council seeks to reassure people over bank details request",
-    "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-    "US and China agree to extend trade truce by six months"
+    "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover"
   ],
   "ideas": [
     {
@@ -61,7 +61,7 @@
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
       "BTC": 48.6,
-      "GOLD": 56.8
+      "GOLD": 56.7
     }
   }
 }
