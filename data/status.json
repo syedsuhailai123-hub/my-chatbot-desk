@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25 17:44 UTC",
+  "updated_utc": "2026-12-25 22:52 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Harry Potter fans and critics give their verdicts on new TV show",
-    "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+    "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "Bruce Willis' wife calls for US dementia registry",
     "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+    "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
+    "UK sees one of its mildest Christmas Days on record",
+    "Strictly Come Dancing crowns its Christmas champions",
+    "Harry Potter fans and critics give their verdicts on new TV show",
     "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
     "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-    "Wham's Last Christmas makes history as the 75th Christmas number one",
-    "Watch: The King's Christmas message in full",
-    "Why are tensions high between the US and Cuba right now?",
-    "Camilla misses traditional service at Sandringham due to flu",
     "China warns of global economic chaos over US chip law",
     "No turkey and a dip in the hot tub - living off-grid over the festive season",
     "Christmas shows 'our fears can be met with hope beyond measure'",
     "Demand for cash jumps in Canada after cyber-attack warning",
-    "Sale of Meta smart glasses banned in Netherlands",
-    "Council seeks to reassure people over bank details request"
+    "Sale of Meta smart glasses banned in Netherlands"
   ],
   "ideas": [
     {
