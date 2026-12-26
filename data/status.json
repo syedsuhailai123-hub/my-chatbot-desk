@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 16:23 UTC",
+  "updated_utc": "2026-12-26 20:52 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Heavy rain and strong winds to disrupt Boxing Day plans",
-    "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-    "Temba Bavuma battles before England dismiss South Africa for 247",
-    "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "US storm continues to disrupt holiday travel",
-    "Two men die in Christmas Day house fire",
-    "Watch: Thousands gather on beaches for festive swims",
+    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "Heavy rain and strong winds sweep in on Boxing Day",
+    "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+    "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "Why are tensions high between the US and Cuba right now?",
+    "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
     "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "Boxing Day sales off to steady start, early data suggests",
-    "Police investigating double murderer Simon Levy over new sexual assault reports",
-    "Boxing Day sales off to steady start, early data suggests",
+    "Watch: Are Boxing Day sales as popular as they used to be?",
+    "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
+    "Boxing Day sales footfall down 11% year on year",
+    "Watch: Are Boxing Day sales as popular as they used to be?",
     "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
     "Are influencers changing the way we see car boot sales?",
-    "China warns of global economic chaos over US chip law",
-    "No turkey and a dip in the hot tub - living off-grid over the festive season"
+    "China warns of global economic chaos over US chip law"
   ],
   "ideas": [
     {
