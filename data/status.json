@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-26 02:58 UTC",
+  "updated_utc": "2026-12-26 09:55 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-24",
-      "close": 49187.5,
-      "change_1d_pct": 4.66
+      "date": "2026-12-25",
+      "close": 49856.13,
+      "change_1d_pct": 1.36
     },
     "GOLD": {
       "date": "2026-12-24",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Cockroaches, memes and cricket: What got India talking in 2026",
-    "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "German voice actors fear being dubbed out of existence by AI",
-    "UK player wins EuroMillions £44.8m Christmas Day jackpot",
-    "The ice swimmer who lost her tolerance to cold... and then found it again",
-    "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
-    "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-    "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-    "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
-    "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "Russia resumes strikes across Ukraine after ceasefire ends",
+    "'It felt like the backyard' - LeBron and Bronny make father-son history",
+    "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "Why Donnarumma is struggling - and what Man City should do",
+    "Watch: Thousands gather on beaches for Christmas Day swims",
+    "Man arrested on suspicion of Christmas Day murder",
+    "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+    "From backstabbing to books - Rachel Duffy a year on from Traitors win",
+    "Al Jazeera network banned from operating in Pakistan",
+    "The reasons behind Liverpool's curious running stats",
+    "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "Are influencers changing the way we see car boot sales?",
     "China warns of global economic chaos over US chip law",
     "No turkey and a dip in the hot tub - living off-grid over the festive season",
-    "Christmas shows 'our fears can be met with hope beyond measure'",
-    "Demand for cash jumps in Canada after cyber-attack warning",
-    "Sale of Meta smart glasses banned in Netherlands"
+    "Christmas shows 'our fears can be met with hope beyond measure'"
   ],
   "ideas": [
     {
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.7,
+      "BTC": 48.8,
       "GOLD": 56.7
     }
   }
