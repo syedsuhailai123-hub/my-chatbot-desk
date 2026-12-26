@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 09:55 UTC",
+  "updated_utc": "2026-12-26 16:23 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Russia resumes strikes across Ukraine after ceasefire ends",
-    "'It felt like the backyard' - LeBron and Bronny make father-son history",
+    "Heavy rain and strong winds to disrupt Boxing Day plans",
+    "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "Temba Bavuma battles before England dismiss South Africa for 247",
     "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "Why Donnarumma is struggling - and what Man City should do",
-    "Watch: Thousands gather on beaches for Christmas Day swims",
-    "Man arrested on suspicion of Christmas Day murder",
-    "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
-    "From backstabbing to books - Rachel Duffy a year on from Traitors win",
-    "Al Jazeera network banned from operating in Pakistan",
-    "The reasons behind Liverpool's curious running stats",
+    "US storm continues to disrupt holiday travel",
+    "Two men die in Christmas Day house fire",
+    "Watch: Thousands gather on beaches for festive swims",
+    "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "Boxing Day sales off to steady start, early data suggests",
+    "Police investigating double murderer Simon Levy over new sexual assault reports",
+    "Boxing Day sales off to steady start, early data suggests",
     "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
     "Are influencers changing the way we see car boot sales?",
     "China warns of global economic chaos over US chip law",
-    "No turkey and a dip in the hot tub - living off-grid over the festive season",
-    "Christmas shows 'our fears can be met with hope beyond measure'"
+    "No turkey and a dip in the hot tub - living off-grid over the festive season"
   ],
   "ideas": [
     {
