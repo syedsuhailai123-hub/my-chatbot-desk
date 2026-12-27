@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27 07:12 UTC",
+  "updated_utc": "2026-12-27 14:36 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Hezbollah's top military commander killed in Israeli air strike",
-    "'She's world class' - Greaves' stock continues to rise",
-    "The basketball player who has a whole tribe watching him",
-    "People killed in crush at Cameroon stadium before Tiakola concert",
-    "England faces more water restrictions this summer unless heavy rain falls",
+    "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+    "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "Man in his 30s dies after Christmas Eve house fire",
+    "Funeral taking place for Hezbollah commander killed in Israeli strike",
+    "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+    "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+    "Rare The Hobbit book found in charity shop sells for £5,200",
+    "Beirut flights to resume after street protests stopped air travel",
+    "Scores injured as pro-Netanyahu protesters clash with Israeli police",
     "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-    "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
-    "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-    "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+    "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+    "The woman who went from bankruptcy to helping others with money woes",
+    "The parkour coach helping children find their courage",
     "Boxing Day sales footfall down 11% year on year",
-    "Watch: Are Boxing Day sales as popular as they used to be?",
-    "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "Are influencers changing the way we see car boot sales?",
-    "China warns of global economic chaos over US chip law"
+    "Watch: Are Boxing Day sales as popular as they used to be?"
   ],
   "ideas": [
     {
