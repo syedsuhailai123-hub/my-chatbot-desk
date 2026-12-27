@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27 14:36 UTC",
+  "updated_utc": "2026-12-27 19:45 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
+    "Two police motorcyclists seriously injured in M40 crash",
+    "Polls close in Serbia's election for new president weeks after Vučić ousted",
+    "Tributes to men killed in Christmas Day house fire",
     "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-    "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "Man in his 30s dies after Christmas Eve house fire",
-    "Funeral taking place for Hezbollah commander killed in Israeli strike",
-    "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+    "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+    "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+    "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
     "Rare The Hobbit book found in charity shop sells for £5,200",
-    "Beirut flights to resume after street protests stopped air travel",
-    "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-    "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "Funeral held for Hezbollah commander killed in Israeli strike",
     "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+    "Historic Paris BHV department store closes after 170 years",
+    "Record rush to court before no-fault evictions ended",
     "The woman who went from bankruptcy to helping others with money woes",
-    "The parkour coach helping children find their courage",
-    "Boxing Day sales footfall down 11% year on year",
-    "Watch: Are Boxing Day sales as popular as they used to be?"
+    "The parkour coach helping children find their courage"
   ],
   "ideas": [
     {
