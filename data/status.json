@@ -1,29 +1,29 @@
 {
-  "updated_utc": "2026-12-27 00:45 UTC",
+  "updated_utc": "2026-12-27 07:12 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-25",
-      "close": 49856.13,
-      "change_1d_pct": 1.36
+      "date": "2026-12-26",
+      "close": 49297.64,
+      "change_1d_pct": -1.12
     },
     "GOLD": {
       "date": "2026-12-24",
-      "close": 3646.7,
-      "change_1d_pct": 0.78
+      "close": 3651.5,
+      "change_1d_pct": 0.91
     }
   },
   "headlines": [
-    "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
-    "Hezbollah's top military commander targeted in air strike, Israel says",
+    "Hezbollah's top military commander killed in Israeli air strike",
+    "'She's world class' - Greaves' stock continues to rise",
+    "The basketball player who has a whole tribe watching him",
+    "People killed in crush at Cameroon stadium before Tiakola concert",
+    "England faces more water restrictions this summer unless heavy rain falls",
+    "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
     "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
     "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
     "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
-    "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-    "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-    "Korean food is having a global moment - but is struggling at home",
-    "Beirut suspends all flights as protests block roads again after Christmas pause",
-    "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
     "Boxing Day sales footfall down 11% year on year",
     "Watch: Are Boxing Day sales as popular as they used to be?",
     "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
