@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-28 06:27 UTC",
+  "updated_utc": "2026-12-28 17:46 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-26",
-      "close": 49297.64,
-      "change_1d_pct": -1.12
+      "date": "2026-12-27",
+      "close": 49236.99,
+      "change_1d_pct": -0.12
     },
     "GOLD": {
       "date": "2026-12-24",
@@ -14,19 +14,19 @@
     }
   },
   "headlines": [
-    "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
-    "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-    "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "Public sector workers can't afford pay cuts, TUC leader warns",
+    "Macron and UN say US strikes on Cuba violated international law",
+    "'It's bombs, not thunder': Cubans at home and abroad react",
+    "Why has the US struck Cuba and what do we know so far?",
+    "Horner in the running to be Ferrari team boss",
+    "Anderson through but Self's dream run ends",
+    "Sutton's predictions v superstar DJ Paul Oakenfold",
+    "Brilliant Bedingham leaves England needing history",
+    "Paul considering retirement after defeat by Doumbe",
+    "Sunderland great Kerr dies aged 79",
     "Why the pressure on Burnham to deliver will ratchet up in 2027",
-    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "Colder air to return to UK this week with chances for snow",
-    "Serbia's student-led movement declares victory in presidential election",
-    "Surprise sisters and epic adventures - five remarkable stories we heard this year",
-    "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "'I'm not a size 10!' - Your rights to return Christmas presents",
     "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "You don't need a receipt - your rights to return Christmas presents",
     "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
     "Historic Paris BHV department store closes after 170 years"
   ],
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.8,
+      "BTC": 48.9,
       "GOLD": 56.7
     }
   }
