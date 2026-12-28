@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27 23:51 UTC",
+  "updated_utc": "2026-12-28 06:27 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
-    "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-    "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-    "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+    "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+    "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
     "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "Woods wants to play majors in 2027 after 'long journey'",
-    "US northeast braces for another powerful winter storm",
-    "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "Trump says he plans to ban US cash transfers to Somalia",
+    "Public sector workers can't afford pay cuts, TUC leader warns",
+    "Why the pressure on Burnham to deliver will ratchet up in 2027",
+    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "Colder air to return to UK this week with chances for snow",
+    "Serbia's student-led movement declares victory in presidential election",
+    "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+    "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
     "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "You don't need a receipt - your rights to return Christmas presents",
     "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-    "Historic Paris BHV department store closes after 170 years",
-    "Record rush to court before no-fault evictions ended",
-    "The woman who went from bankruptcy to helping others with money woes"
+    "Historic Paris BHV department store closes after 170 years"
   ],
   "ideas": [
     {
