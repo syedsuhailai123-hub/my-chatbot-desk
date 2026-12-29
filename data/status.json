@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 17:59 UTC",
+  "updated_utc": "2026-12-29 23:35 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,16 +14,16 @@
     }
   },
   "headlines": [
-    "Eleven-year-old becomes Mongolia's top Buddhist leader",
-    "Hawaii volcano breaks record with 59th eruption since 2024",
-    "Three dead after storms in US northeast as West Coast braces for more severe weather",
-    "Bunting sends Barney packing as Chisnall wins again",
-    "Finland's president tells BBC how Putin apologised for downed Russian missile",
-    "Mum killed at Christmas was kind friend, say family",
-    "Discount retailer Poundstretcher on brink of administration",
-    "Snow and ice warnings for parts of UK as colder weather set to arrive",
-    "Tribute to dad stabbed outside home on Christmas Day",
-    "UK 'can't support' US strikes on Cuba, says Burnham",
+    "Spurs on the up but De Zerbi must fix obvious striker flaw",
+    "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+    "Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains",
+    "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
+    "Five star Leeds thrash Hull to move into top four",
+    "'Giant of Northern Soul' DJ Russ Winstanley dies",
+    "Four dead after storms in US northeast as West Coast braces for more severe weather",
+    "Cubans tell of anxiety and fears over what could follow US strikes",
+    "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "Why has the US struck Cuba and what do we know so far?",
     "Discount retailer Poundstretcher on brink of administration",
     "Man who sofa surfed for two years calls for housing action",
     "Cost of living increases debt concerns",
