@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 09:32 UTC",
+  "updated_utc": "2026-12-29 17:59 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-    "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
-    "The potential striker signings that could save a club's season",
-    "The amateur goalkeepers with millions of online fans",
-    "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
-    "I travelled six hours a day by bus to watch my husband die",
-    "Chinese trail runner stripped of 100km title over missing cable",
-    "The Papers:  Trump's 'Cuban missile crisis' condemned",
-    "Small boat arrivals fell in 2026 - what might be behind the drop?",
-    "Why has the US struck Cuba and what do we know so far?",
+    "Eleven-year-old becomes Mongolia's top Buddhist leader",
+    "Hawaii volcano breaks record with 59th eruption since 2024",
+    "Three dead after storms in US northeast as West Coast braces for more severe weather",
+    "Bunting sends Barney packing as Chisnall wins again",
+    "Finland's president tells BBC how Putin apologised for downed Russian missile",
+    "Mum killed at Christmas was kind friend, say family",
+    "Discount retailer Poundstretcher on brink of administration",
+    "Snow and ice warnings for parts of UK as colder weather set to arrive",
+    "Tribute to dad stabbed outside home on Christmas Day",
+    "UK 'can't support' US strikes on Cuba, says Burnham",
+    "Discount retailer Poundstretcher on brink of administration",
     "Man who sofa surfed for two years calls for housing action",
-    "Cost of living increases raise debt concerns",
+    "Cost of living increases debt concerns",
     "'I'm not a size 10!' - Your rights to return Christmas presents",
-    "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
+    "Trump says he will not sign bill that puts tight limits on AI chip exports"
   ],
   "ideas": [
     {
