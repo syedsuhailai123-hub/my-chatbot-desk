@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30 15:07 UTC",
+  "updated_utc": "2026-12-30 21:22 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-    "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
-    "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
+    "Second 48-hour ceasefire between Ukraine and Russia takes effect",
     "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-    "Man charged with murder of his mother in south-east London",
-    "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-    "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-    "New Dune film to be released in China despite cancellation of premiere",
-    "Deportation review hearing for mother of Henry Nowak killer",
+    "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+    "Loughnane breaks McCoy's record for most winners in a year",
+    "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+    "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "Fifteen taken to hospital after tower block fire",
+    "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+    "Ukrainians hope for respite ahead of new year ceasefire",
+    "California reels from another winter storm as New Year's parade faces uncertainty",
     "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
     "Google says cutting-edge AI code stolen in Christmas hack",
     "Young people have 'important part' in politics",
-    "India's biggest corporate feuds that went public in 2026",
-    "The end of the world? Why some experts are worried - and others aren't"
+    "India's biggest corporate feuds that went public in 2026"
   ],
   "ideas": [
     {
