@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 23:35 UTC",
+  "updated_utc": "2026-12-30 06:21 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -8,27 +8,27 @@
       "change_1d_pct": -0.55
     },
     "GOLD": {
-      "date": "2026-12-28",
-      "close": 3603.1,
-      "change_1d_pct": -1.2
+      "date": "2026-12-29",
+      "close": 3564.2,
+      "change_1d_pct": -1.08
     }
   },
   "headlines": [
-    "Spurs on the up but De Zerbi must fix obvious striker flaw",
-    "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
-    "Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains",
-    "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
-    "Five star Leeds thrash Hull to move into top four",
-    "'Giant of Northern Soul' DJ Russ Winstanley dies",
-    "Four dead after storms in US northeast as West Coast braces for more severe weather",
-    "Cubans tell of anxiety and fears over what could follow US strikes",
-    "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "Why has the US struck Cuba and what do we know so far?",
+    "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+    "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+    "'The space mission that's kept me awake at night'",
+    "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+    "Adoption rights campaigner Philomena Lee dies",
+    "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+    "Google says cutting-edge AI code stolen in Christmas hack",
+    "'Rig and die': Nigeria's controversial campaign against voter fraud",
+    "New video games and industry trends to watch in 2027",
+    "Four dead after storms in US northeast as West Coast braces for severe weather",
+    "Google says cutting-edge AI code stolen in Christmas hack",
+    "India's biggest corporate feuds that went public in 2026",
     "Discount retailer Poundstretcher on brink of administration",
     "Man who sofa surfed for two years calls for housing action",
-    "Cost of living increases debt concerns",
-    "'I'm not a size 10!' - Your rights to return Christmas presents",
-    "Trump says he will not sign bill that puts tight limits on AI chip exports"
+    "Cost of living increases debt concerns"
   ],
   "ideas": [
     {
@@ -61,7 +61,7 @@
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
       "BTC": 49.0,
-      "GOLD": 56.6
+      "GOLD": 56.4
     }
   }
 }

@@ -321,8 +321,20 @@
       "mode_note": "Learning: 4/30 trades needed before any mode change."
     },
     "GOLD-1d-breakout": {
-      "open": null,
-      "last_signal_t": 1795150800,
+      "open": {
+        "side": -1,
+        "entry": 3564.199951171875,
+        "entry_t": 1798520400,
+        "last_t": 1798520400,
+        "atr": 94.29523773003893,
+        "stop": 3705.6428077669334,
+        "target": 3281.314237981758,
+        "max_hold": 15,
+        "bars_held": 0,
+        "opened": "2026-12-29 05:00 UTC",
+        "shadow": false
+      },
+      "last_signal_t": 1798520400,
       "trades": [
         {
           "slot": "GOLD-1d-breakout",
