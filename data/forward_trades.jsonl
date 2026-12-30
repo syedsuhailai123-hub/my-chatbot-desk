@@ -39,3 +39,4 @@
 {"entry_utc": "2026-12-23 16:00 UTC", "exit_utc": "2026-12-23 17:00 UTC", "side": "SHORT", "entry": 3592.2, "exit": 3613.91, "reason": "Stop loss", "pnl": -50.88, "R": -1.0, "cash_after": 10125.48}
 {"entry_utc": "2026-12-24 04:00 UTC", "exit_utc": "2026-12-28 00:00 UTC", "side": "LONG", "entry": 3650.9, "exit": 3630.1, "reason": "Stop loss", "pnl": -50.63, "R": -1.0, "cash_after": 10074.86}
 {"entry_utc": "2026-12-28 07:00 UTC", "exit_utc": "2026-12-29 16:00 UTC", "side": "SHORT", "entry": 3616.5, "exit": 3566.14, "reason": "Take profit", "pnl": 99.56, "R": 1.976, "cash_after": 10174.42}
+{"entry_utc": "2026-12-30 02:00 UTC", "exit_utc": "2026-12-30 06:00 UTC", "side": "SHORT", "entry": 3561.4, "exit": 3581.02, "reason": "Stop loss", "pnl": -50.87, "R": -1.0, "cash_after": 10123.55}
