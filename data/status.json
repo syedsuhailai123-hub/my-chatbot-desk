@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30 21:22 UTC",
+  "updated_utc": "2026-12-31 02:40 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -8,27 +8,27 @@
       "change_1d_pct": -1.9
     },
     "GOLD": {
-      "date": "2026-12-29",
-      "close": 3564.2,
-      "change_1d_pct": -1.08
+      "date": "2026-12-30",
+      "close": 3533.6,
+      "change_1d_pct": -0.86
     }
   },
   "headlines": [
-    "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-    "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
-    "Loughnane breaks McCoy's record for most winners in a year",
-    "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-    "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-    "Fifteen taken to hospital after tower block fire",
-    "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
-    "Ukrainians hope for respite ahead of new year ceasefire",
-    "California reels from another winter storm as New Year's parade faces uncertainty",
+    "California's Rose Parade postponed for first time ever over relentless storm",
+    "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+    "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+    "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
+    "Can the food we eat boost our mood?",
+    "Bishop says more than 30 Christians beheaded in Mozambique",
+    "A sliding doors moment - so will the real Liverpool now stand up?",
+    "England's record-breaking coastal path facing rerouting in battle with sea",
+    "Why Man Utd's January agenda hangs on Rashford's future",
+    "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
     "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
     "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-    "Google says cutting-edge AI code stolen in Christmas hack",
-    "Young people have 'important part' in politics",
-    "India's biggest corporate feuds that went public in 2026"
+    "Google says cutting-edge AI code stolen in Christmas hack"
   ],
   "ideas": [
     {
@@ -61,7 +61,7 @@
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
       "BTC": 48.9,
-      "GOLD": 56.4
+      "GOLD": 56.3
     }
   }
 }
