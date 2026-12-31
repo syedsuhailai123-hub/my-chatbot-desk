@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-31 02:40 UTC",
+  "updated_utc": "2026-12-31 10:52 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-29",
-      "close": 48033.08,
-      "change_1d_pct": -1.9
+      "date": "2026-12-30",
+      "close": 49938.2,
+      "change_1d_pct": 3.97
     },
     "GOLD": {
       "date": "2026-12-30",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "California's Rose Parade postponed for first time ever over relentless storm",
-    "What to line your stomach with if you're drinking tonight - from a hangover scientist",
-    "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
-    "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-    "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
-    "Can the food we eat boost our mood?",
-    "Bishop says more than 30 Christians beheaded in Mozambique",
-    "A sliding doors moment - so will the real Liverpool now stand up?",
-    "England's record-breaking coastal path facing rerouting in battle with sea",
-    "Why Man Utd's January agenda hangs on Rashford's future",
-    "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-    "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-    "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-    "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-    "Google says cutting-edge AI code stolen in Christmas hack"
+    "Teen dies and eight in hospital after Dudley car and bus crash",
+    "Dozens feared dead after avalanche buries Kashmir village",
+    "Dropped spinner Lyon in Australia plans for India",
+    "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+    "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+    "Maguire penalty award at Arsenal was incorrect - panel",
+    "Household energy bills forecast to fall in spring - but by just 1%",
+    "Can you beat BBC Sport's bumper sports quiz of 2026?",
+    "Reform says it would sell Channel 4 to help fund stripped back BBC",
+    "Household energy bills forecast to fall in spring - but by just 1%",
+    "Bet365 boss gets £276m payout but profits fall",
+    "Trump signs legislation to ban Chinese cars from US market",
+    "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+    "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on"
   ],
   "ideas": [
     {
@@ -60,7 +60,7 @@
     "hit_rate": 33.3,
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
-      "BTC": 48.9,
+      "BTC": 49.0,
       "GOLD": 56.3
     }
   }
