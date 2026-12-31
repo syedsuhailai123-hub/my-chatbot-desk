@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31 10:52 UTC",
+  "updated_utc": "2026-12-31 18:43 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -15,20 +15,20 @@
   },
   "headlines": [
     "Teen dies and eight in hospital after Dudley car and bus crash",
-    "Dozens feared dead after avalanche buries Kashmir village",
-    "Dropped spinner Lyon in Australia plans for India",
-    "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-    "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-    "Maguire penalty award at Arsenal was incorrect - panel",
-    "Household energy bills forecast to fall in spring - but by just 1%",
-    "Can you beat BBC Sport's bumper sports quiz of 2026?",
-    "Reform says it would sell Channel 4 to help fund stripped back BBC",
+    "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+    "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+    "Everton aiming to have new owners by summer 2027",
+    "Wildcats breed in England for first time in a century",
+    "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+    "Mother found dead at Dulwich home helped women flee violence, family say",
+    "Why has the US banned Chinese cars?",
+    "Google Maps waterfall joke got 'a bit out of hand'",
+    "Why has the US banned Chinese cars?",
+    "From Gucci to Lululemon: How a boss's blunder can hurt a business",
     "Household energy bills forecast to fall in spring - but by just 1%",
     "Bet365 boss gets £276m payout but profits fall",
-    "Trump signs legislation to ban Chinese cars from US market",
-    "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-    "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on"
+    "Trump signs legislation to ban Chinese cars from US market"
   ],
   "ideas": [
     {

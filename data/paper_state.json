@@ -2,8 +2,20 @@
   "equity": 10275.430491075676,
   "slots": {
     "BTC-1h-trend": {
-      "open": null,
-      "last_signal_t": 1798660800,
+      "open": {
+        "side": -1,
+        "entry": 49081.83984375,
+        "entry_t": 1798736400,
+        "last_t": 1798736400,
+        "atr": 499.58298723144435,
+        "stop": 49831.21432459717,
+        "target": 47583.090882055665,
+        "max_hold": 48,
+        "bars_held": 0,
+        "opened": "2026-12-31 17:00 UTC",
+        "shadow": false
+      },
+      "last_signal_t": 1798736400,
       "trades": [
         {
           "slot": "BTC-1h-trend",
