@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31 18:43 UTC",
+  "updated_utc": "2027-01-01 00:32 UTC",
   "forward_start_utc": "2026-11-08 18:00 UTC",
   "rules_unchanged": true,
   "status": "FAIL",
@@ -10,8 +10,14 @@
   "profit_factor": 0.98,
   "avg_R": -0.007,
   "max_drawdown_pct": -3.99,
-  "buy_and_hold_since_start_pct": -12.04,
-  "open_position": null,
+  "buy_and_hold_since_start_pct": -12.02,
+  "open_position": {
+    "side": "LONG",
+    "entry": 3587.8,
+    "stop": 3563.24,
+    "target": 3636.62,
+    "opened_utc": "2026-12-31 18:00 UTC"
+  },
   "criteria": {
     "min_trades": 40,
     "min_profit_factor": 1.2,

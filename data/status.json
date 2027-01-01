@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31 18:43 UTC",
+  "updated_utc": "2027-01-01 00:32 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -8,27 +8,27 @@
       "change_1d_pct": 3.97
     },
     "GOLD": {
-      "date": "2026-12-30",
-      "close": 3533.6,
-      "change_1d_pct": -0.86
+      "date": "2026-12-31",
+      "close": 3588.9,
+      "change_1d_pct": 1.56
     }
   },
   "headlines": [
-    "Teen dies and eight in hospital after Dudley car and bus crash",
-    "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-    "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-    "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-    "Everton aiming to have new owners by summer 2027",
-    "Wildcats breed in England for first time in a century",
-    "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-    "Mother found dead at Dulwich home helped women flee violence, family say",
-    "Why has the US banned Chinese cars?",
-    "Google Maps waterfall joke got 'a bit out of hand'",
+    "Stop young people being 'left behind', archbishop to say in new year speech",
+    "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+    "Energy bills rise for millions as new price cap kicks in",
+    "Lifelong smoking ban for under-18s starts in UK",
+    "Trump raises US auto tariffs on Canada in trade war escalation",
+    "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
+    "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
+    "Fireworks, drones and bell tolling at new year celebrations across the world",
+    "Child killer Mary Bell has died",
+    "Trump says US working to get stranded Americans out of Cuba",
+    "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+    "Energy bills rise for millions as new price cap kicks in",
     "Why has the US banned Chinese cars?",
     "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-    "Household energy bills forecast to fall in spring - but by just 1%",
-    "Bet365 boss gets £276m payout but profits fall",
-    "Trump signs legislation to ban Chinese cars from US market"
+    "Household energy bills forecast to fall in spring - but by just 1%"
   ],
   "ideas": [
     {
@@ -61,7 +61,7 @@
     "avg_return_pct": -4.89,
     "baseline_up_pct": {
       "BTC": 49.0,
-      "GOLD": 56.3
+      "GOLD": 56.2
     }
   }
 }
