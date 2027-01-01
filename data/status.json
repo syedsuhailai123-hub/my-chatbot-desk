@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01 08:16 UTC",
+  "updated_utc": "2027-01-01 17:23 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-    "Trump says US working to get stranded Americans out of Cuba",
-    "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
-    "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
-    "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
-    "Two arrested after man dies in Slough triple stabbing",
-    "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-    "Trump raises US auto tariffs on Canada in trade war escalation",
-    "Tornado hits LA as powerful storm upends California New Year celebrations",
-    "California's Rose Parade postponed for first time ever over relentless storm",
+    "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+    "Powerful storm threatens second tornado near Los Angeles",
+    "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+    "Superb Smith dismantles Anderson to book Joyce semi-final",
+    "Now not the time for Shaw and Maguire contract talks - Pochettino",
+    "Man arrested over attempted rape of girl, 14",
+    "New Year's Day parade brings colour to London",
+    "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "As war drags on, what are Russians' hopes and fears for 2027?",
+    "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+    "Energy bills rise for millions as price cap jumps by 26%",
+    "Energy bills are soaring - here are four things you can do",
+    "It's now easier to end a subscription - here's how to do it",
     "Why it's getting easier to end your subscriptions",
-    "Could you be entitled to a £100 energy payment?",
-    "Trump raises US auto tariffs on Canada in trade war escalation",
-    "Will I get the £100 energy payment and when will I receive it?",
-    "Four things to consider as energy prices soar"
+    "Could you be entitled to a £100 energy payment?"
   ],
   "ideas": [
     {
