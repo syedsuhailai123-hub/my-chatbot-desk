@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2027-01-02 06:08 UTC",
+  "updated_utc": "2027-01-02 13:40 UTC",
   "ai_status": "error: HTTPError: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
   "prices": {
     "BTC": {
-      "date": "2026-12-31",
-      "close": 49323.19,
-      "change_1d_pct": -1.23
+      "date": "2027-01-01",
+      "close": 47345.85,
+      "change_1d_pct": -4.01
     },
     "GOLD": {
       "date": "2026-12-31",
@@ -14,21 +14,21 @@
     }
   },
   "headlines": [
-    "David Miliband says 2027 'shaping up to be year of living dangerously'",
-    "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
-    "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
-    "We're hearing sirens and seeing flares:  BBC reporter in Jerusalem",
     "What we know about US and Israel's latest strikes on Iran",
-    "Analysis: Trump reignites Iran war and readies for fight with Congress",
-    "Storm Eric brings snow and ice for parts of the UK",
-    "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-    "'Elbows up': How Carney's Canada is pushing back against Trump",
-    "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+    "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+    "Arrests after 52 dogs stolen from research site",
+    "New snow and ice warnings issued as cold weather continues to grip UK",
+    "Ex-Liverpool manager Rafael Benitez appointed Ipswich boss",
+    "How fresh attacks on Iran by US and Israel have unfolded",
+    "Dangerous drivers who kill could face lifetime driving ban",
+    "Middle East conflict could tip world closer to recession, economist warns",
+    "Smokejumping and other unusual career paths to new US Congress",
+    "Five-year-old boy dies in parents' arms after developing sepsis",
+    "Middle East conflict could tip world closer to recession, economist warns",
+    "How Pepsi lost its fizz in the soda wars",
     "Energy bills rise for millions as price cap jumps by 26%",
     "Energy bills are soaring - here are four things you can do",
-    "It's now easier to end a subscription - here's how to do it",
-    "Why it's getting easier to end your subscriptions",
-    "Could you be entitled to a £100 energy payment?"
+    "It's now easier to end a subscription - here's how to do it"
   ],
   "ideas": [
     {
